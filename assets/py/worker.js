@@ -31,12 +31,14 @@ async function boot(indexURL, compatURL) {
 const FIG_SETUP = `
 import matplotlib
 matplotlib.use("AGG")
-import matplotlib.pyplot as _plt, io as _io, base64 as _b64, js as _js
+import matplotlib.pyplot as _plt, warnings as _warnings, io as _io, base64 as _b64, js as _js
 def _meh_show(*args, **kwargs):
     for num in _plt.get_fignums():
         fig = _plt.figure(num)
         buf = _io.BytesIO()
-        fig.savefig(buf, format="png", dpi=110, bbox_inches="tight")
+        with _warnings.catch_warnings():  # the browser version of matplotlib warns about its own code
+            _warnings.simplefilter("ignore", DeprecationWarning)
+            fig.savefig(buf, format="png", dpi=110, bbox_inches="tight")
         _js.mehFigure(_b64.b64encode(buf.getvalue()).decode())
     _plt.close("all")
 _plt.show = _meh_show
@@ -69,7 +71,7 @@ async function run({ id, code, load = [], micropip = [], deps = true, keep = fal
   }
   const usesMpl = /\bmatplotlib\b|\bseaborn\b|\.plot\(|\.hist\(/.test(code);
   if (usesMpl && !installed.has("matplotlib")) {
-    await pyodide.loadPackage("matplotlib");
+    await pyodide.loadPackage("matplotlib", { messageCallback: () => {} });
     installed.add("matplotlib");
   }
   if (installed.has("matplotlib")) pyodide.runPython(FIG_SETUP);
