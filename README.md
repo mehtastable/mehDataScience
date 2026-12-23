@@ -70,12 +70,12 @@ python3 tools/course.py --engine   # get the current course page code from ../me
 
 Every example's page shows the versions it was tested with, a matching `pip install` line, and the versions it gets in the browser. These come from `content/env.js`, which `tools/build_env.py` generates from each example's imports. It also writes:
 
-- `requirements.txt`: every library the examples import, at the tested versions. For a local environment: `python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`.
+- `requirements.txt` (+ `requirements-nodeps.txt`): every library the examples import, at the tested versions. For a local environment: `python3 -m venv .venv && source .venv/bin/activate`, then `pip install -r requirements.txt && pip install --no-deps -r requirements-nodeps.txt`. The second file holds lifelines, whose metadata asks for pandas < 3 although it runs on pandas 3; without `--no-deps` pip refuses the whole set.
 - `requirements-browser.txt` (+ `-nodeps`): the same libraries at Pyodide's versions, for testing browser compatibility on desktop.
 
 **In the browser.** Pyodide (`assets/py/worker.js`, `runner.js`) loads Python from cdn.jsdelivr.net and downloads only the packages each example imports; the browser caches them. Compiled libraries come at the versions Pyodide builds (Pyodide 314.0.8 has scikit-learn 1.8.0, pandas 3.0.2, statsmodels 0.14.6), which can be older than the desktop ones. `assets/py/compat.py` translates the few newer arguments the examples use (for example `LogisticRegression(alpha=...)`) and prints a note when it does. Pure-Python packages missing from Pyodide (seaborn, DiCE, lifelines) are installed from PyPI with micropip. Examples that need PyTorch, Transformers, SHAP, lime, great_tables, MLflow, an API key or a dataset download are marked desktop only (14 of 93).
 
-**Checks.** A GitHub workflow runs these weekly (and on pushes that change content). It's at `.github/workflows/check.yml`:
+**Checks.** A GitHub workflow runs these on the 1st of each month; run it by hand any time from the Actions tab ("Run workflow"). It's at `.github/workflows/check.yml`:
 
 ```bash
 python3 tools/run_examples.py                 # every example on requirements.txt; rebuilds gallery figures
@@ -102,7 +102,7 @@ Gallery figures follow a few rules (see the "A Clean Plotting Style" entry): a c
 - `assets/figures/`: gallery images, rendered from the examples
 - `tools/run_examples.py`: runs the examples and rebuilds the figures
 - `tools/build_env.py`, `check_browser.py`, `check_links.py`, `pyodide-packages.json`: version notes, requirements files and checks
-- `.github/workflows/check.yml`: weekly checks on GitHub
+- `.github/workflows/check.yml`: monthly checks on GitHub
 - `aether/`: shared styles and backgrounds; don't edit
 - `brand/`: meh.DataScience logo, icons and favicon
 

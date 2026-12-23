@@ -67,7 +67,15 @@ async function run({ id, code, load = [], micropip = [], deps = true, keep = fal
     post("status", { text: `Installing ${pip.join(", ")} from PyPI…` });
     await pyodide.loadPackage("micropip", { messageCallback: () => {} });
     const mp = pyodide.pyimport("micropip");
-    await mp.install.callKwargs(pip, { deps });
+    // micropip logs its own progress ("micropip already loaded…", "No new packages to load") to Python's
+    // output; mute it during the install. A failed install still raises, and run() reports the error.
+    const quiet = { batched: () => {} };
+    pyodide.setStdout(quiet); pyodide.setStderr(quiet);
+    try { await mp.install.callKwargs(pip, { deps }); }
+    finally {
+      pyodide.setStdout({ batched: (s) => post("stdout", { text: s }) });
+      pyodide.setStderr({ batched: (s) => post("stderr", { text: s }) });
+    }
     pip.forEach((p) => installed.add(p));
   }
   const usesMpl = /\bmatplotlib\b|\bseaborn\b|\.plot\(|\.hist\(/.test(code);
