@@ -10,7 +10,7 @@ The **method chooser** (`#chooser`) asks a few questions about your project and 
 
 The **beginner course** (`course/`) is eight short lessons with exercises and solutions, for people who are new to data science. It links to the method pages for more.
 
-Built on mehtastable Aether 2 with Atmospheres, the same design as mehtastable.github.io: the header's **Appearance** menu picks one of nine themes, a background (patterns or artwork) and an intensity. Defaults are Midnight, Latent Space and Subtle (`assets/site-config.js`). Set in IBM Plex Mono; the project accent is blue (education / research). Long-form content sits on opaque panels so the background never sits behind body text or code.
+It has the same look as mehtastable.github.io: the header's **Appearance** menu picks one of nine themes, a background (patterns or artwork) and an intensity. Defaults are Midnight, Latent Space and Subtle (`assets/site-config.js`). Set in IBM Plex Mono; the project accent is blue (education / research). Long-form content sits on opaque panels so the background never sits behind body text or code.
 
 Appearance choices are saved under the same `appearance` key as mehtastable.github.io. Browsers keep storage per origin, so a visitor's choice carries between the two sites when this one is served at `mehtastable.github.io/mehDataScience/`.
 
@@ -90,23 +90,10 @@ python3 tools/build_env.py                    # regenerate content/env.js and th
 
 Gallery figures follow a few rules (see the "A Clean Plotting Style" entry): a colorblind-checked palette used in a fixed order, one y-axis per chart, titles that state the finding, direct labels in text ink, and a "Simulated data" note on any figure made from simulated data.
 
-## Aether
-
-`aether.json` lists the kit files aether-sync copies (tokens, the shared `meh-lockup.css` header and the app identity in `brand/`) and tells it to run `tools/sync_aether.py` when the kit's version changes. That script copies the tokens, the shared `meh-lockup.css` header, the Atmospheres stylesheet and its 30 WebP backgrounds, and the kit's meh.DataScience app identity (into `brand/`). It also regenerates `aether/atmospheres/catalog.js` (the Appearance menu's lists) and updates the `?v=` cache tags in `index.html`:
-
-```bash
-cd ~/dev/personal_projects
-python3 aether-sync/aether.py sync mehDataScience
-```
-
-Or run the script directly: `python3 tools/sync_aether.py` (kit at `../Aether_Kit`). Run it again after editing `styles.css`, `app.js` or `content/` so browsers fetch the new files.
-
-Don't edit anything in `aether/` by hand. Put project styles in `styles.css`, which reads only `--aether-*` variables. Site settings (default background, intensity, random pool) are in `assets/site-config.js`.
-
 ## Files
 
 - `index.html`: page shell
-- `styles.css`: meh.DataScience styles on top of the Aether tokens
+- `styles.css`: the site's styles
 - `app.js`: search, routing, Appearance menu, chooser, playground, version notes, copy buttons
 - `assets/py/`: in-browser Python (`worker.js` runs Pyodide, `runner.js` is the editor and output panel, `compat.py` bridges library versions)
 - `assets/appearance-head.js`, `assets/site-config.js`: apply the saved appearance before first paint; site defaults
@@ -114,11 +101,10 @@ Don't edit anything in `aether/` by hand. Put project styles in `styles.css`, wh
 - `content/`: all method entries (`viz.js` = figure gallery, `color.js` = color and accessibility, `xai.js` = explainable AI, `practice.js` = fairness, uncertainty, forecasting baselines, data validation, MLflow), `sources.js` (per-claim sources), `env.js` (generated library versions)
 - `assets/figures/`: gallery images, rendered from the examples
 - `tools/run_examples.py`: runs the examples and rebuilds the figures
-- `tools/sync_aether.py`: syncs `aether/` and `brand/` from Aether_Kit
 - `tools/build_env.py`, `check_browser.py`, `check_links.py`, `pyodide-packages.json`: version notes, requirements files and checks
 - `tools/check-workflow.yml`: weekly checks on GitHub (move to `.github/workflows/check.yml`)
-- `aether/`: synced from Aether_Kit (tokens, header lockup, Atmospheres and backgrounds, catalog)
-- `brand/`: meh.DataScience logo, icons and favicon, from the kit's app identity
+- `aether/`: shared styles and backgrounds; don't edit
+- `brand/`: meh.DataScience logo, icons and favicon
 
 ## Sources and versions
 

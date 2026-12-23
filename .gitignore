@@ -1,3 +1,8 @@
 .DS_Store
 __pycache__/
 *.pyc
+# Local style tools
+aether.json
+aether.lock.json
+tools/sync_aether.py
+brand/README.md

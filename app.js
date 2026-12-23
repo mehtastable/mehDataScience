@@ -14,10 +14,10 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch {} },
   };
 
-  // ── Appearance (Aether Atmospheres) ──
+  // ── Appearance ──
   // Same logic and storage key ("appearance") as mehtastable.github.io's site.js, so choices carry over
   // between the two sites when both are served from mehtastable.github.io. Lists come from
-  // aether/atmospheres/catalog.js, which tools/sync_aether.py generates from the Aether kit.
+  // aether/atmospheres/catalog.js.
   (function appearance() {
     const CAT = window.AETHER_CATALOG || {}, SITE = window.SITE_CONFIG || {};
     const THEMES = CAT.themes || [{ id: "midnight", label: "Midnight", bg: "deep-space" }];

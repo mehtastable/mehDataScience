@@ -1,4 +1,4 @@
-// Site settings you can edit by hand. tools/sync_aether.py never touches this file.
+// Site settings you can edit by hand.
 // Appearance choices are saved under the same "appearance" key as mehtastable.github.io,
 // so when this site is served at mehtastable.github.io/mehDataScience/ a visitor's theme
 // and background follow them between the two sites.
