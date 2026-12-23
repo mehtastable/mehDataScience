@@ -1,0 +1,2025 @@
+{
+"packages": {
+"affine": {
+"imports": [
+"affine"
+],
+"version": "2.4.0"
+},
+"affine-tests": {
+"imports": [],
+"version": "2.4.0"
+},
+"aiohappyeyeballs": {
+"imports": [
+"aiohappyeyeballs"
+],
+"version": "2.6.1"
+},
+"aiohttp": {
+"imports": [
+"aiohttp"
+],
+"version": "3.13.5"
+},
+"aiohttp-tests": {
+"imports": [],
+"version": "3.13.5"
+},
+"aiosignal": {
+"imports": [
+"aiosignal"
+],
+"version": "1.4.0"
+},
+"altair": {
+"imports": [
+"altair"
+],
+"version": "6.0.0"
+},
+"annotated-doc": {
+"imports": [
+"annotated_doc"
+],
+"version": "0.0.4"
+},
+"annotated-types": {
+"imports": [
+"annotated_types"
+],
+"version": "0.7.0"
+},
+"annotated-types-tests": {
+"imports": [],
+"version": "0.7.0"
+},
+"anyio": {
+"imports": [
+"anyio"
+],
+"version": "4.13.0"
+},
+"argon2-cffi": {
+"imports": [
+"argon2"
+],
+"version": "23.1.0"
+},
+"argon2-cffi-bindings": {
+"imports": [
+"_argon2_cffi_bindings"
+],
+"version": "25.1.0"
+},
+"astropy": {
+"imports": [
+"astropy"
+],
+"version": "7.2.0"
+},
+"astropy-iers-data": {
+"imports": [
+"astropy_iers_data"
+],
+"version": "0.2026.4.1.15.5.49"
+},
+"astropy-iers-data-tests": {
+"imports": [],
+"version": "0.2026.4.1.15.5.49"
+},
+"asttokens": {
+"imports": [
+"asttokens"
+],
+"version": "3.0.1"
+},
+"async-timeout": {
+"imports": [
+"async_timeout"
+],
+"version": "5.0.1"
+},
+"asyncpg": {
+"imports": [
+"asyncpg"
+],
+"version": "0.31.0"
+},
+"atomicwrites": {
+"imports": [
+"atomicwrites"
+],
+"version": "1.4.1"
+},
+"attrs": {
+"imports": [
+"attr",
+"attrs"
+],
+"version": "26.1.0"
+},
+"audioop-lts": {
+"imports": [
+"audioop"
+],
+"version": "0.2.2"
+},
+"b2d": {
+"imports": [
+"b2d"
+],
+"version": "0.7.4"
+},
+"bcrypt": {
+"imports": [
+"bcrypt"
+],
+"version": "5.0.0"
+},
+"beautifulsoup4": {
+"imports": [
+"bs4"
+],
+"version": "4.14.3"
+},
+"bilby-cython": {
+"imports": [
+"bilby_cython"
+],
+"version": "0.5.4"
+},
+"bilby-cython-tests": {
+"imports": [],
+"version": "0.5.4"
+},
+"biopython": {
+"imports": [
+"Bio",
+"BioSQL"
+],
+"version": "1.87"
+},
+"bitarray": {
+"imports": [
+"bitarray"
+],
+"version": "3.8.1"
+},
+"bitarray-tests": {
+"imports": [],
+"version": "3.8.1"
+},
+"bitstring": {
+"imports": [
+"bitstring"
+],
+"version": "4.4.0"
+},
+"bleach": {
+"imports": [
+"bleach"
+],
+"version": "6.3.0"
+},
+"bokeh": {
+"imports": [
+"bokeh"
+],
+"version": "3.9.0"
+},
+"boost-histogram": {
+"imports": [
+"boost_histogram"
+],
+"version": "1.7.1"
+},
+"bottleneck": {
+"imports": [
+"bottleneck"
+],
+"version": "1.6.0"
+},
+"brotli": {
+"imports": [
+"brotli"
+],
+"version": "1.2.0"
+},
+"cachetools": {
+"imports": [
+"cachetools"
+],
+"version": "7.0.5"
+},
+"cartopy": {
+"imports": [
+"cartopy"
+],
+"version": "0.25.0"
+},
+"cartopy-tests": {
+"imports": [],
+"version": "0.25.0"
+},
+"casadi": {
+"imports": [
+"casadi"
+],
+"version": "3.7.2"
+},
+"cbor-diag": {
+"imports": [
+"cbor_diag"
+],
+"version": "1.1.2"
+},
+"certifi": {
+"imports": [
+"certifi"
+],
+"version": "2026.4.22"
+},
+"cffi": {
+"imports": [
+"cffi"
+],
+"version": "2.0.0"
+},
+"cffi-example": {
+"imports": [
+"cffi_example"
+],
+"version": "0.1"
+},
+"cftime": {
+"imports": [
+"cftime"
+],
+"version": "1.6.5"
+},
+"charset-normalizer": {
+"imports": [
+"charset_normalizer"
+],
+"version": "3.4.7"
+},
+"clarabel": {
+"imports": [
+"clarabel"
+],
+"version": "0.11.1"
+},
+"click": {
+"imports": [
+"click"
+],
+"version": "8.3.1"
+},
+"cligj": {
+"imports": [
+"cligj"
+],
+"version": "0.7.2"
+},
+"clingo": {
+"imports": [
+"clingo"
+],
+"version": "5.8.0"
+},
+"cloudpickle": {
+"imports": [
+"cloudpickle"
+],
+"version": "3.1.2"
+},
+"cmyt": {
+"imports": [
+"cmyt"
+],
+"version": "2.0.2"
+},
+"cobs": {
+"imports": [
+"cobs"
+],
+"version": "1.2.2"
+},
+"colorspacious": {
+"imports": [
+"colorspacious"
+],
+"version": "1.1.2"
+},
+"contourpy": {
+"imports": [
+"contourpy"
+],
+"version": "1.3.3"
+},
+"coolprop": {
+"imports": [
+"CoolProp"
+],
+"version": "7.2.0"
+},
+"coolprop-tests": {
+"imports": [],
+"version": "7.2.0"
+},
+"coverage": {
+"imports": [
+"coverage"
+],
+"version": "7.13.5"
+},
+"crc32c": {
+"imports": [
+"crc32c"
+],
+"version": "2.8"
+},
+"crcmod": {
+"imports": [
+"crcmod"
+],
+"version": "1.7"
+},
+"cryptography": {
+"imports": [
+"cryptography"
+],
+"version": "47.0.0"
+},
+"cssselect": {
+"imports": [
+"cssselect"
+],
+"version": "1.4.0"
+},
+"cvxpy-base": {
+"imports": [
+"cvxpy"
+],
+"version": "1.8.2"
+},
+"cvxpy-base-tests": {
+"imports": [],
+"version": "1.8.2"
+},
+"cycler": {
+"imports": [
+"cycler"
+],
+"version": "0.12.1"
+},
+"cysignals": {
+"imports": [
+"cysignals"
+],
+"version": "1.12.3"
+},
+"cytoolz": {
+"imports": [
+"cytoolz"
+],
+"version": "1.1.0"
+},
+"cytoolz-tests": {
+"imports": [],
+"version": "1.1.0"
+},
+"decorator": {
+"imports": [
+"decorator"
+],
+"version": "5.2.1"
+},
+"demes": {
+"imports": [
+"demes"
+],
+"version": "0.2.3"
+},
+"deprecated": {
+"imports": [
+"deprecated"
+],
+"version": "1.3.1"
+},
+"deprecation": {
+"imports": [
+"deprecation"
+],
+"version": "2.1.0"
+},
+"diskcache": {
+"imports": [
+"diskcache"
+],
+"version": "5.6.3"
+},
+"distlib": {
+"imports": [
+"distlib"
+],
+"version": "0.4.0"
+},
+"distro": {
+"imports": [
+"distro"
+],
+"version": "1.9.0"
+},
+"dnspython": {
+"imports": [
+"dns"
+],
+"version": "2.8.0"
+},
+"docutils": {
+"imports": [
+"docutils"
+],
+"version": "0.22.4"
+},
+"donfig": {
+"imports": [
+"donfig"
+],
+"version": "0.8.1.post1"
+},
+"donfig-tests": {
+"imports": [],
+"version": "0.8.1.post1"
+},
+"duckdb": {
+"imports": [
+"duckdb"
+],
+"version": "1.5.1"
+},
+"ewah-bool-utils": {
+"imports": [
+"ewah_bool_utils"
+],
+"version": "1.3.0"
+},
+"ewah-bool-utils-tests": {
+"imports": [],
+"version": "1.3.0"
+},
+"exceptiongroup": {
+"imports": [
+"exceptiongroup"
+],
+"version": "1.3.1"
+},
+"executing": {
+"imports": [
+"executing"
+],
+"version": "2.2.1"
+},
+"fastapi": {
+"imports": [
+"fastapi"
+],
+"version": "0.136.1"
+},
+"fiona": {
+"imports": [
+"fiona"
+],
+"version": "1.10.1"
+},
+"fonttools": {
+"imports": [
+"fontTools"
+],
+"version": "4.62.1"
+},
+"freesasa": {
+"imports": [
+"freesasa"
+],
+"version": "2.2.1"
+},
+"frozenlist": {
+"imports": [
+"frozenlist"
+],
+"version": "1.8.0"
+},
+"fsspec": {
+"imports": [
+"fsspec"
+],
+"version": "2026.3.0"
+},
+"fsspec-tests": {
+"imports": [],
+"version": "2026.3.0"
+},
+"future": {
+"imports": [
+"future"
+],
+"version": "1.0.0"
+},
+"future-tests": {
+"imports": [],
+"version": "1.0.0"
+},
+"galpy": {
+"imports": [
+"galpy"
+],
+"version": "1.11.2"
+},
+"geopandas": {
+"imports": [
+"geopandas"
+],
+"version": "1.1.3"
+},
+"geopandas-tests": {
+"imports": [],
+"version": "1.1.3"
+},
+"gmpy2": {
+"imports": [
+"gmpy2"
+],
+"version": "2.3.0"
+},
+"google-crc32c": {
+"imports": [
+"google_crc32c"
+],
+"version": "1.8.0"
+},
+"h11": {
+"imports": [
+"h11"
+],
+"version": "0.16.0"
+},
+"h3": {
+"imports": [
+"h3"
+],
+"version": "4.4.2"
+},
+"h5py": {
+"imports": [
+"h5py"
+],
+"version": "3.13.0"
+},
+"h5py-tests": {
+"imports": [],
+"version": "3.13.0"
+},
+"healpy": {
+"imports": [
+"healpy"
+],
+"version": "1.19.0"
+},
+"healpy-tests": {
+"imports": [],
+"version": "1.19.0"
+},
+"highspy": {
+"imports": [
+"highspy"
+],
+"version": "1.13.1"
+},
+"html5lib": {
+"imports": [
+"html5lib"
+],
+"version": "1.1"
+},
+"httpcore": {
+"imports": [
+"httpcore"
+],
+"version": "1.0.9"
+},
+"httpx": {
+"imports": [
+"httpx"
+],
+"version": "0.28.1"
+},
+"idna": {
+"imports": [
+"idna"
+],
+"version": "3.11"
+},
+"igraph": {
+"imports": [
+"igraph"
+],
+"version": "1.0.0"
+},
+"imageio": {
+"imports": [
+"imageio"
+],
+"version": "2.37.3"
+},
+"iminuit": {
+"imports": [
+"iminuit"
+],
+"version": "2.30.1"
+},
+"iniconfig": {
+"imports": [
+"iniconfig"
+],
+"version": "2.3.0"
+},
+"inspice": {
+"imports": [
+"InSpice"
+],
+"version": "1.7.0.5"
+},
+"ipython": {
+"imports": [
+"IPython"
+],
+"version": "9.12.0"
+},
+"ipython-tests": {
+"imports": [],
+"version": "9.12.0"
+},
+"jedi": {
+"imports": [
+"jedi"
+],
+"version": "0.19.2"
+},
+"jedi-tests": {
+"imports": [],
+"version": "0.19.2"
+},
+"jinja2": {
+"imports": [
+"jinja2"
+],
+"version": "3.1.6"
+},
+"jiter": {
+"imports": [
+"jiter"
+],
+"version": "0.13.0"
+},
+"joblib": {
+"imports": [
+"joblib"
+],
+"version": "1.5.3"
+},
+"joblib-tests": {
+"imports": [],
+"version": "1.5.3"
+},
+"jsonpatch": {
+"imports": [
+"jsonpatch"
+],
+"version": "1.33"
+},
+"jsonpointer": {
+"imports": [
+"jsonpointer"
+],
+"version": "3.1.1"
+},
+"jsonschema": {
+"imports": [
+"jsonschema"
+],
+"version": "4.26.0"
+},
+"jsonschema-specifications": {
+"imports": [
+"jsonschema_specifications"
+],
+"version": "2025.9.1"
+},
+"jsonschema-specifications-tests": {
+"imports": [],
+"version": "2025.9.1"
+},
+"jsonschema-tests": {
+"imports": [],
+"version": "4.26.0"
+},
+"kiwisolver": {
+"imports": [
+"kiwisolver"
+],
+"version": "1.5.0"
+},
+"lakers-python": {
+"imports": [
+"lakers"
+],
+"version": "0.6.2"
+},
+"lazy-loader": {
+"imports": [
+"lazy_loader"
+],
+"version": "0.5"
+},
+"lazy-object-proxy": {
+"imports": [
+"lazy_object_proxy"
+],
+"version": "1.12.0"
+},
+"libblis": {
+"imports": [],
+"version": "2.1"
+},
+"libcrc32c": {
+"imports": [],
+"version": "1.1.0"
+},
+"libcst": {
+"imports": [
+"libcst"
+],
+"version": "1.8.6"
+},
+"libcst-tests": {
+"imports": [],
+"version": "1.8.6"
+},
+"libgdal": {
+"imports": [],
+"version": "3.8.3"
+},
+"libgeos": {
+"imports": [],
+"version": "3.12.1"
+},
+"libhdf5": {
+"imports": [],
+"version": "1.12.1"
+},
+"libheif": {
+"imports": [],
+"version": "1.12.0"
+},
+"libngspice": {
+"imports": [],
+"version": "46"
+},
+"libopenblas": {
+"imports": [],
+"version": "0.3.31"
+},
+"libproj": {
+"imports": [],
+"version": "9.6.2"
+},
+"librt": {
+"imports": [
+"librt"
+],
+"version": "0.8.1"
+},
+"libsuitesparse": {
+"imports": [],
+"version": "5.11.0"
+},
+"libtaglib": {
+"imports": [],
+"version": "2.1.1"
+},
+"lightgbm": {
+"imports": [
+"lightgbm"
+],
+"version": "4.6.0"
+},
+"logbook": {
+"imports": [
+"logbook"
+],
+"version": "1.9.2"
+},
+"lxml": {
+"imports": [
+"lxml"
+],
+"version": "6.1.3"
+},
+"lz4": {
+"imports": [
+"lz4"
+],
+"version": "4.4.5"
+},
+"markupsafe": {
+"imports": [
+"markupsafe"
+],
+"version": "3.0.3"
+},
+"matplotlib": {
+"imports": [
+"pylab",
+"mpl_toolkits",
+"matplotlib"
+],
+"version": "3.10.8"
+},
+"matplotlib-inline": {
+"imports": [
+"matplotlib-inline"
+],
+"version": "0.2.1"
+},
+"matplotlib-tests": {
+"imports": [],
+"version": "3.10.8"
+},
+"memory-allocator": {
+"imports": [
+"memory_allocator"
+],
+"version": "0.2.0"
+},
+"micropip": {
+"imports": [
+"micropip"
+],
+"version": "0.11.1"
+},
+"ml-dtypes": {
+"imports": [
+"ml_dtypes"
+],
+"version": "0.5.4"
+},
+"mmh3": {
+"imports": [
+"mmh3"
+],
+"version": "5.2.1"
+},
+"more-itertools": {
+"imports": [
+"more_itertools"
+],
+"version": "11.0.1"
+},
+"mpmath": {
+"imports": [
+"mpmath"
+],
+"version": "1.4.1"
+},
+"mpmath-tests": {
+"imports": [],
+"version": "1.4.1"
+},
+"msgpack": {
+"imports": [
+"msgpack"
+],
+"version": "1.1.2"
+},
+"msgspec": {
+"imports": [
+"msgspec"
+],
+"version": "0.20.0"
+},
+"msprime": {
+"imports": [
+"msprime"
+],
+"version": "1.4.1"
+},
+"multidict": {
+"imports": [
+"multidict"
+],
+"version": "6.7.1"
+},
+"munch": {
+"imports": [
+"munch"
+],
+"version": "4.0.0"
+},
+"mypy": {
+"imports": [
+"mypyc",
+"mypy"
+],
+"version": "1.19.1"
+},
+"mypy-tests": {
+"imports": [],
+"version": "1.19.1"
+},
+"mysqlclient": {
+"imports": [
+"MySQLdb"
+],
+"version": "2.2.8"
+},
+"narwhals": {
+"imports": [
+"narwhals"
+],
+"version": "2.18.1"
+},
+"ndindex": {
+"imports": [
+"ndindex"
+],
+"version": "1.10.1"
+},
+"ndindex-tests": {
+"imports": [],
+"version": "1.10.1"
+},
+"netcdf4": {
+"imports": [
+"netCDF4"
+],
+"version": "1.7.4"
+},
+"networkx": {
+"imports": [
+"networkx"
+],
+"version": "3.6.1"
+},
+"networkx-tests": {
+"imports": [],
+"version": "3.6.1"
+},
+"newick": {
+"imports": [
+"newick"
+],
+"version": "1.11.0"
+},
+"nh3": {
+"imports": [
+"nh3"
+],
+"version": "0.3.4"
+},
+"nlopt": {
+"imports": [
+"nlopt"
+],
+"version": "2.9.1"
+},
+"nltk": {
+"imports": [
+"nltk"
+],
+"version": "3.9.4"
+},
+"nltk-tests": {
+"imports": [],
+"version": "3.9.4"
+},
+"numcodecs": {
+"imports": [
+"numcodecs"
+],
+"version": "0.15.1"
+},
+"numcodecs-tests": {
+"imports": [],
+"version": "0.15.1"
+},
+"numpy": {
+"imports": [
+"numpy"
+],
+"version": "2.4.6"
+},
+"numpy-tests": {
+"imports": [
+"numpy-tests"
+],
+"version": "2.4.6"
+},
+"openai": {
+"imports": [
+"openai"
+],
+"version": "2.30.0"
+},
+"opencv-python": {
+"imports": [
+"cv2"
+],
+"version": "4.11.0.86"
+},
+"optlang": {
+"imports": [
+"optlang"
+],
+"version": "1.9.0"
+},
+"optlang-tests": {
+"imports": [],
+"version": "1.9.0"
+},
+"orjson": {
+"imports": [
+"orjson"
+],
+"version": "3.11.8"
+},
+"packaging": {
+"imports": [
+"packaging"
+],
+"version": "26.1"
+},
+"pandas": {
+"imports": [
+"pandas"
+],
+"version": "3.0.2"
+},
+"pandas-tests": {
+"imports": [],
+"version": "3.0.2"
+},
+"parso": {
+"imports": [
+"parso"
+],
+"version": "0.8.6"
+},
+"patsy": {
+"imports": [
+"patsy"
+],
+"version": "1.0.2"
+},
+"patsy-tests": {
+"imports": [],
+"version": "1.0.2"
+},
+"pcodec": {
+"imports": [
+"pcodec"
+],
+"version": "1.0.1"
+},
+"peewee": {
+"imports": [
+"peewee"
+],
+"version": "4.0.4"
+},
+"peewee-tests": {
+"imports": [],
+"version": "4.0.4"
+},
+"phispy": {
+"imports": [
+"PhiSpyModules",
+"PhiSpyRepeatFinder"
+],
+"version": "5.0.6"
+},
+"pi-heif": {
+"imports": [
+"pi_heif"
+],
+"version": "1.3.0"
+},
+"pillow": {
+"imports": [
+"PIL"
+],
+"version": "12.2.0"
+},
+"pillow-heif": {
+"imports": [
+"pillow_heif"
+],
+"version": "1.3.0"
+},
+"pkgconfig": {
+"imports": [
+"pkgconfig"
+],
+"version": "1.6.0"
+},
+"platformdirs": {
+"imports": [
+"platformdirs"
+],
+"version": "4.9.4"
+},
+"pluggy": {
+"imports": [
+"pluggy"
+],
+"version": "1.6.0"
+},
+"ply": {
+"imports": [
+"ply"
+],
+"version": "3.11"
+},
+"polars": {
+"imports": [
+"polars"
+],
+"version": "1.33.1"
+},
+"prompt-toolkit": {
+"imports": [
+"prompt_toolkit"
+],
+"version": "3.0.52"
+},
+"propcache": {
+"imports": [
+"propcache"
+],
+"version": "0.4.1"
+},
+"protobuf": {
+"imports": [
+"google"
+],
+"version": "7.34.1"
+},
+"psycopg": {
+"imports": [
+"psycopg"
+],
+"version": "3.3.5"
+},
+"psycopg-binary": {
+"imports": [
+"psycopg_binary"
+],
+"version": "3.3.5"
+},
+"psycopg-c": {
+"imports": [
+"psycopg_c"
+],
+"version": "3.3.5"
+},
+"pure-eval": {
+"imports": [
+"pure_eval"
+],
+"version": "0.2.3"
+},
+"py": {
+"imports": [
+"py"
+],
+"version": "1.11.0"
+},
+"pyarrow": {
+"imports": [
+"pyarrow"
+],
+"version": "22.0.0"
+},
+"pyclipper": {
+"imports": [
+"pyclipper"
+],
+"version": "1.4.0"
+},
+"pycparser": {
+"imports": [
+"pycparser"
+],
+"version": "3.0"
+},
+"pycryptodome": {
+"imports": [
+"Crypto"
+],
+"version": "3.23.0"
+},
+"pycryptodome-tests": {
+"imports": [],
+"version": "3.23.0"
+},
+"pydantic": {
+"imports": [
+"pydantic"
+],
+"version": "2.12.5"
+},
+"pydantic-core": {
+"imports": [
+"pydantic_core"
+],
+"version": "2.41.5"
+},
+"pydoc-data": {
+"imports": [
+"pydoc_data"
+],
+"version": "1.0.0"
+},
+"pyerfa": {
+"imports": [
+"erfa"
+],
+"version": "2.0.1.5"
+},
+"pyerfa-tests": {
+"imports": [],
+"version": "2.0.1.5"
+},
+"pygame-ce": {
+"imports": [
+"pygame"
+],
+"version": "2.5.7"
+},
+"pygments": {
+"imports": [
+"pygments"
+],
+"version": "2.20.0"
+},
+"pyheif": {
+"imports": [
+"pyheif"
+],
+"version": "0.8.0"
+},
+"pyiceberg": {
+"imports": [
+"pyiceberg"
+],
+"version": "0.11.1"
+},
+"pyinstrument": {
+"imports": [
+"pyinstrument"
+],
+"version": "5.1.2"
+},
+"pymongo": {
+"imports": [
+"pymongo",
+"gridfs"
+],
+"version": "4.16.0"
+},
+"pynacl": {
+"imports": [
+"nacl"
+],
+"version": "1.6.2"
+},
+"pyodide-http": {
+"imports": [
+"pyodide_http"
+],
+"version": "0.2.2"
+},
+"pyodide-unix-timezones": {
+"imports": [
+"unix_timezones"
+],
+"version": "1.0.0"
+},
+"pyparsing": {
+"imports": [
+"pyparsing"
+],
+"version": "3.3.2"
+},
+"pyproj": {
+"imports": [
+"pyproj"
+],
+"version": "3.7.2"
+},
+"pyroaring": {
+"imports": [
+"pyroaring"
+],
+"version": "1.0.4"
+},
+"pyrodigal": {
+"imports": [
+"pyrodigal"
+],
+"version": "3.7.1"
+},
+"pyrodigal-tests": {
+"imports": [],
+"version": "3.7.1"
+},
+"pyrsistent": {
+"imports": [
+"_pyrsistent_version",
+"pyrsistent"
+],
+"version": "0.20.0"
+},
+"pysam": {
+"imports": [
+"pysam"
+],
+"version": "0.23.0"
+},
+"pyshp": {
+"imports": [
+"shapefile"
+],
+"version": "3.0.3"
+},
+"pytaglib": {
+"imports": [
+"taglib"
+],
+"version": "3.2.0"
+},
+"pytest": {
+"imports": [
+"_pytest",
+"pytest"
+],
+"version": "9.0.2"
+},
+"pytest-asyncio": {
+"imports": [
+"pytest_asyncio"
+],
+"version": "0.25.3"
+},
+"pytest-benchmark": {
+"imports": [
+"pytest_benchmark"
+],
+"version": "4.0.0"
+},
+"pytest-httpx": {
+"imports": [
+"pytest_httpx"
+],
+"version": "0.36.0"
+},
+"python-calamine": {
+"imports": [
+"python_calamine"
+],
+"version": "0.6.2"
+},
+"python-dateutil": {
+"imports": [
+"dateutil"
+],
+"version": "2.9.0.post0"
+},
+"python-flirt": {
+"imports": [
+"flirt"
+],
+"version": "0.9.10"
+},
+"python-sat": {
+"imports": [
+"pysat"
+],
+"version": "1.8.dev26"
+},
+"python-solvespace": {
+"imports": [
+"python_solvespace"
+],
+"version": "3.0.8"
+},
+"pytz": {
+"imports": [
+"pytz"
+],
+"version": "2026.1.post1"
+},
+"pywavelets": {
+"imports": [
+"pywt"
+],
+"version": "1.9.0"
+},
+"pywavelets-tests": {
+"imports": [],
+"version": "1.9.0"
+},
+"pyxirr": {
+"imports": [
+"pyxirr"
+],
+"version": "0.10.8"
+},
+"pyyaml": {
+"imports": [
+"_yaml",
+"yaml"
+],
+"version": "6.0.3"
+},
+"rasterio": {
+"imports": [
+"rasterio"
+],
+"version": "1.5.0"
+},
+"rateslib": {
+"imports": [
+"rateslib"
+],
+"version": "2.7.1"
+},
+"rebound": {
+"imports": [
+"rebound"
+],
+"version": "4.4.7"
+},
+"reboundx": {
+"imports": [
+"reboundx"
+],
+"version": "4.4.1"
+},
+"referencing": {
+"imports": [
+"referencing"
+],
+"version": "0.37.0"
+},
+"referencing-tests": {
+"imports": [],
+"version": "0.37.0"
+},
+"regex": {
+"imports": [
+"regex"
+],
+"version": "2026.3.32"
+},
+"regex-tests": {
+"imports": [],
+"version": "2026.3.32"
+},
+"requests": {
+"imports": [
+"requests"
+],
+"version": "2.33.1"
+},
+"retrying": {
+"imports": [
+"retrying"
+],
+"version": "1.4.2"
+},
+"rich": {
+"imports": [
+"rich"
+],
+"version": "14.3.3"
+},
+"rpds-py": {
+"imports": [
+"rpds"
+],
+"version": "0.30.0"
+},
+"ruamel-yaml": {
+"imports": [
+"ruamel"
+],
+"version": "0.19.1"
+},
+"safetensors": {
+"imports": [
+"safetensors"
+],
+"version": "0.7.0"
+},
+"scikit-image": {
+"imports": [
+"skimage"
+],
+"version": "0.26.0"
+},
+"scikit-image-tests": {
+"imports": [],
+"version": "0.26.0"
+},
+"scikit-learn": {
+"imports": [
+"sklearn"
+],
+"version": "1.8.0"
+},
+"scikit-learn-tests": {
+"imports": [],
+"version": "1.8.0"
+},
+"scipy": {
+"imports": [
+"scipy"
+],
+"version": "1.18.0"
+},
+"scipy-tests": {
+"imports": [],
+"version": "1.18.0"
+},
+"screed": {
+"imports": [
+"bigtests",
+"screed"
+],
+"version": "1.1.3"
+},
+"screed-tests": {
+"imports": [],
+"version": "1.1.3"
+},
+"sentencepiece": {
+"imports": [
+"sentencepiece"
+],
+"version": "0.2.1"
+},
+"setuptools": {
+"imports": [
+"_distutils_hack",
+"setuptools"
+],
+"version": "82.0.1"
+},
+"setuptools-tests": {
+"imports": [],
+"version": "82.0.1"
+},
+"shapely": {
+"imports": [
+"shapely"
+],
+"version": "2.1.2"
+},
+"shapely-tests": {
+"imports": [],
+"version": "2.1.2"
+},
+"simplejson": {
+"imports": [
+"simplejson"
+],
+"version": "3.20.2"
+},
+"simplejson-tests": {
+"imports": [],
+"version": "3.20.2"
+},
+"sisl": {
+"imports": [
+"sisl_toolbox",
+"sisl"
+],
+"version": "0.16.4"
+},
+"sisl-tests": {
+"imports": [],
+"version": "0.16.4"
+},
+"six": {
+"imports": [
+"six"
+],
+"version": "1.17.0"
+},
+"smart-open": {
+"imports": [
+"smart_open"
+],
+"version": "7.5.1"
+},
+"sniffio": {
+"imports": [
+"sniffio"
+],
+"version": "1.3.1"
+},
+"sniffio-tests": {
+"imports": [],
+"version": "1.3.1"
+},
+"sortedcontainers": {
+"imports": [
+"sortedcontainers"
+],
+"version": "2.4.0"
+},
+"soundfile": {
+"imports": [
+"soundfile"
+],
+"version": "0.12.1"
+},
+"soupsieve": {
+"imports": [
+"soupsieve"
+],
+"version": "2.8.3"
+},
+"sourmash": {
+"imports": [
+"sourmash"
+],
+"version": "4.8.14"
+},
+"soxr": {
+"imports": [
+"soxr"
+],
+"version": "0.5.0.post1"
+},
+"sparseqr": {
+"imports": [
+"sparseqr"
+],
+"version": "1.2"
+},
+"sqlalchemy": {
+"imports": [
+"sqlalchemy"
+],
+"version": "2.0.48"
+},
+"sqlalchemy-tests": {
+"imports": [],
+"version": "2.0.48"
+},
+"stack-data": {
+"imports": [
+"stack_data"
+],
+"version": "0.6.3"
+},
+"starlette": {
+"imports": [
+"starlette"
+],
+"version": "1.0.0"
+},
+"statsmodels": {
+"imports": [
+"statsmodels"
+],
+"version": "0.14.6"
+},
+"strictyaml": {
+"imports": [
+"strictyaml"
+],
+"version": "1.7.3"
+},
+"svgwrite": {
+"imports": [
+"svgwrite"
+],
+"version": "1.4.3"
+},
+"swiglpk": {
+"imports": [
+"swiglpk"
+],
+"version": "5.0.13"
+},
+"sympy": {
+"imports": [
+"isympy",
+"sympy"
+],
+"version": "1.14.0"
+},
+"sympy-tests": {
+"imports": [],
+"version": "1.14.0"
+},
+"tblib": {
+"imports": [
+"tblib"
+],
+"version": "3.2.2"
+},
+"termcolor": {
+"imports": [
+"termcolor"
+],
+"version": "3.3.0"
+},
+"texttable": {
+"imports": [
+"texttable"
+],
+"version": "1.7.0"
+},
+"texture2ddecoder": {
+"imports": [
+"texture2ddecoder"
+],
+"version": "1.0.6"
+},
+"threadpoolctl": {
+"imports": [
+"threadpoolctl"
+],
+"version": "3.6.0"
+},
+"tiktoken": {
+"imports": [
+"tiktoken",
+"tiktoken_ext"
+],
+"version": "0.12.0"
+},
+"tomli": {
+"imports": [
+"tomli"
+],
+"version": "2.4.1"
+},
+"tomli-w": {
+"imports": [
+"tomli_w"
+],
+"version": "1.2.0"
+},
+"toolz": {
+"imports": [
+"tlz",
+"toolz"
+],
+"version": "1.1.0"
+},
+"toolz-tests": {
+"imports": [],
+"version": "1.1.0"
+},
+"tqdm": {
+"imports": [
+"tqdm"
+],
+"version": "4.67.3"
+},
+"traitlets": {
+"imports": [
+"traitlets"
+],
+"version": "5.14.3"
+},
+"traitlets-tests": {
+"imports": [],
+"version": "5.14.3"
+},
+"traits": {
+"imports": [
+"traits"
+],
+"version": "7.1.0"
+},
+"traits-tests": {
+"imports": [],
+"version": "7.1.0"
+},
+"tree-sitter": {
+"imports": [
+"tree_sitter"
+],
+"version": "0.23.2"
+},
+"tree-sitter-go": {
+"imports": [
+"tree_sitter_go"
+],
+"version": "0.23.3"
+},
+"tree-sitter-java": {
+"imports": [
+"tree_sitter_java"
+],
+"version": "0.23.4"
+},
+"tree-sitter-python": {
+"imports": [
+"tree_sitter_python"
+],
+"version": "0.23.4"
+},
+"tskit": {
+"imports": [
+"tskit"
+],
+"version": "1.0.2"
+},
+"typing-extensions": {
+"imports": [
+"typing_extensions"
+],
+"version": "4.15.0"
+},
+"typing-inspection": {
+"imports": [
+"typing_inspection"
+],
+"version": "0.4.2"
+},
+"tzdata": {
+"imports": [
+"tzdata"
+],
+"version": "2025.3"
+},
+"ujson": {
+"imports": [
+"ujson"
+],
+"version": "5.12.0"
+},
+"uncertainties": {
+"imports": [
+"uncertainties"
+],
+"version": "3.2.3"
+},
+"unyt": {
+"imports": [
+"unyt"
+],
+"version": "3.1.0"
+},
+"unyt-tests": {
+"imports": [],
+"version": "3.1.0"
+},
+"urllib3": {
+"imports": [
+"urllib3"
+],
+"version": "2.6.3"
+},
+"vega-datasets": {
+"imports": [
+"vega_datasets"
+],
+"version": "0.9.0"
+},
+"vega-datasets-tests": {
+"imports": [],
+"version": "0.9.0"
+},
+"vrplib": {
+"imports": [
+"vrplib"
+],
+"version": "2.1.0"
+},
+"wcwidth": {
+"imports": [
+"wcwidth"
+],
+"version": "0.6.0"
+},
+"webencodings": {
+"imports": [
+"webencodings"
+],
+"version": "0.5.1"
+},
+"wordcloud": {
+"imports": [
+"wordcloud"
+],
+"version": "1.9.6"
+},
+"wrapt": {
+"imports": [
+"wrapt"
+],
+"version": "2.1.2"
+},
+"xarray": {
+"imports": [
+"xarray"
+],
+"version": "2026.2.0"
+},
+"xarray-tests": {
+"imports": [],
+"version": "2026.2.0"
+},
+"xgboost": {
+"imports": [
+"xgboost"
+],
+"version": "2.1.4"
+},
+"xlrd": {
+"imports": [
+"xlrd"
+],
+"version": "2.0.2"
+},
+"xxhash": {
+"imports": [
+"xxhash"
+],
+"version": "3.6.0"
+},
+"xyzservices": {
+"imports": [
+"xyzservices"
+],
+"version": "2026.3.0"
+},
+"xyzservices-tests": {
+"imports": [],
+"version": "2026.3.0"
+},
+"yarl": {
+"imports": [
+"yarl"
+],
+"version": "1.23.0"
+},
+"yt": {
+"imports": [
+"yt"
+],
+"version": "4.4.2"
+},
+"zarr": {
+"imports": [
+"zarr"
+],
+"version": "3.2.1"
+},
+"zarr-tests": {
+"imports": [],
+"version": "3.2.1"
+},
+"zengl": {
+"imports": [
+"zengl",
+"_zengl"
+],
+"version": "2.7.2"
+},
+"zfpy": {
+"imports": [
+"zfpy"
+],
+"version": "1.0.1"
+},
+"zstandard": {
+"imports": [
+"zstandard"
+],
+"version": "0.25.0"
+}
+},
+"pyodide": "314.0.8",
+"python": "3.14.2"
+}

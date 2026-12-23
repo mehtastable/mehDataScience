@@ -1,0 +1,747 @@
+/* Aether Atmospheres 0.4.0 — optional theme + background extension.
+   Load after Aether's original stylesheet when using it alongside Aether. */
+[data-atmosphere-theme="midnight"] {
+  color-scheme: dark;
+  --aether-background: #00022E;
+  --aether-nav: #00205B;
+  --aether-surface: #10183D;
+  --aether-elevated: #132B55;
+  --aether-text: #FFF8E7;
+  --aether-muted: #AAB8D4;
+  --aether-border: #365078;
+  --aether-control-border: #7183A3;
+  --aether-primary: #00FFFF;
+  --aether-primary-text: #00022E;
+  --aether-primary-hover: #80FFFF;
+  --aether-primary-active: #00CCCC;
+  --aether-focus: #00FFFF;
+  --aether-link: #00FFFF;
+  --aether-selection: #132B55;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #AAB8D4;
+  --aether-disabled-bg: #132B55;
+  --aether-disabled-text: #AAB8D4;
+  --aether-info: #60A5FA;
+  --aether-creative: #A78BFA;
+  --aether-analytics: #2DD4BF;
+  --aether-success: #4ADE80;
+  --aether-warning: #FBBF24;
+  --aether-priority: #FFB86B;
+  --aether-error: #FB7185;
+  --aether-brand-frame: #A0A0A0;
+  --aether-brand-face: #00FFFF;
+  --aether-brand-background: #00022E;
+  --aether-ambient-accent: #00FFFF;
+}
+[data-atmosphere-theme="nebula"] {
+  color-scheme: dark;
+  --aether-background: #080923;
+  --aether-nav: #17152E;
+  --aether-surface: #221B43;
+  --aether-elevated: #30264E;
+  --aether-text: #FFF8E7;
+  --aether-muted: #C7BFE3;
+  --aether-border: #514776;
+  --aether-control-border: #8E82B2;
+  --aether-primary: #00FFFF;
+  --aether-primary-text: #00022E;
+  --aether-primary-hover: #80FFFF;
+  --aether-primary-active: #00CCCC;
+  --aether-focus: #00FFFF;
+  --aether-link: #00FFFF;
+  --aether-selection: #383264;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #C7BFE3;
+  --aether-disabled-bg: #30264E;
+  --aether-disabled-text: #C7BFE3;
+  --aether-info: #60A5FA;
+  --aether-creative: #A78BFA;
+  --aether-analytics: #2DD4BF;
+  --aether-success: #4ADE80;
+  --aether-warning: #FBBF24;
+  --aether-priority: #FFB86B;
+  --aether-error: #FB7185;
+  --aether-brand-frame: #A0A0A0;
+  --aether-brand-face: #00FFFF;
+  --aether-brand-background: #080923;
+  --aether-ambient-accent: #A78BFA;
+}
+[data-atmosphere-theme="event-horizon"] {
+  color-scheme: dark;
+  --aether-background: #000000;
+  --aether-nav: #111113;
+  --aether-surface: #18181B;
+  --aether-elevated: #27272A;
+  --aether-text: #FFF8E7;
+  --aether-muted: #C1C2C8;
+  --aether-border: #424249;
+  --aether-control-border: #85858D;
+  --aether-primary: #00FFFF;
+  --aether-primary-text: #00022E;
+  --aether-primary-hover: #80FFFF;
+  --aether-primary-active: #00CCCC;
+  --aether-focus: #00FFFF;
+  --aether-link: #00FFFF;
+  --aether-selection: #27272A;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #C1C2C8;
+  --aether-disabled-bg: #27272A;
+  --aether-disabled-text: #C1C2C8;
+  --aether-info: #60A5FA;
+  --aether-creative: #A78BFA;
+  --aether-analytics: #2DD4BF;
+  --aether-success: #4ADE80;
+  --aether-warning: #FBBF24;
+  --aether-priority: #FFB86B;
+  --aether-error: #FB7185;
+  --aether-brand-frame: #A0A0A0;
+  --aether-brand-face: #00FFFF;
+  --aether-brand-background: #000000;
+  --aether-ambient-accent: #FFB86B;
+}
+[data-atmosphere-theme="quantum"] {
+  color-scheme: dark;
+  --aether-background: #031B26;
+  --aether-nav: #082431;
+  --aether-surface: #092F3D;
+  --aether-elevated: #103747;
+  --aether-text: #FFF8E7;
+  --aether-muted: #B2D0D7;
+  --aether-border: #36596A;
+  --aether-control-border: #729BA8;
+  --aether-primary: #00FFFF;
+  --aether-primary-text: #00022E;
+  --aether-primary-hover: #80FFFF;
+  --aether-primary-active: #00CCCC;
+  --aether-focus: #00FFFF;
+  --aether-link: #00FFFF;
+  --aether-selection: #164654;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #B2D0D7;
+  --aether-disabled-bg: #103747;
+  --aether-disabled-text: #B2D0D7;
+  --aether-info: #60A5FA;
+  --aether-creative: #A78BFA;
+  --aether-analytics: #2DD4BF;
+  --aether-success: #4ADE80;
+  --aether-warning: #FBBF24;
+  --aether-priority: #FFB86B;
+  --aether-error: #FB7185;
+  --aether-brand-frame: #A0A0A0;
+  --aether-brand-face: #00FFFF;
+  --aether-brand-background: #031B26;
+  --aether-ambient-accent: #2DD4BF;
+}
+[data-atmosphere-theme="celestial"] {
+  color-scheme: dark;
+  --aether-background: #001437;
+  --aether-nav: #00205B;
+  --aether-surface: #10264A;
+  --aether-elevated: #193357;
+  --aether-text: #FFF8E7;
+  --aether-muted: #BCCFE8;
+  --aether-border: #486788;
+  --aether-control-border: #829FC2;
+  --aether-primary: #00FFFF;
+  --aether-primary-text: #00022E;
+  --aether-primary-hover: #80FFFF;
+  --aether-primary-active: #00CCCC;
+  --aether-focus: #00FFFF;
+  --aether-link: #00FFFF;
+  --aether-selection: #234A75;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #BCCFE8;
+  --aether-disabled-bg: #193357;
+  --aether-disabled-text: #BCCFE8;
+  --aether-info: #60A5FA;
+  --aether-creative: #A78BFA;
+  --aether-analytics: #2DD4BF;
+  --aether-success: #4ADE80;
+  --aether-warning: #FBBF24;
+  --aether-priority: #FFB86B;
+  --aether-error: #FB7185;
+  --aether-brand-frame: #A0A0A0;
+  --aether-brand-face: #00FFFF;
+  --aether-brand-background: #001437;
+  --aether-ambient-accent: #60A5FA;
+}
+[data-atmosphere-theme="solar"] {
+  color-scheme: light;
+  --aether-background: #FFF8E7;
+  --aether-nav: #00205B;
+  --aether-surface: #FFFFFF;
+  --aether-elevated: #FFFCF5;
+  --aether-text: #00022E;
+  --aether-muted: #475569;
+  --aether-border: #D8D2C4;
+  --aether-control-border: #737A85;
+  --aether-primary: #006A75;
+  --aether-primary-text: #FFFFFF;
+  --aether-primary-hover: #005560;
+  --aether-primary-active: #003D45;
+  --aether-focus: #006A75;
+  --aether-link: #006A75;
+  --aether-selection: #E6FFFF;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #AAB8D4;
+  --aether-disabled-bg: #F5ECD6;
+  --aether-disabled-text: #475569;
+  --aether-info: #1D4ED8;
+  --aether-creative: #6D28D9;
+  --aether-analytics: #0F766E;
+  --aether-success: #166534;
+  --aether-warning: #7A5C00;
+  --aether-priority: #A34B08;
+  --aether-error: #B91C1C;
+  --aether-brand-frame: #00022E;
+  --aether-brand-face: #006A75;
+  --aether-brand-background: #FFF8E7;
+  --aether-ambient-accent: #006A75;
+}
+[data-atmosphere-theme="velocity"] {
+  color-scheme: dark;
+  --aether-background: #00022E;
+  --aether-nav: #0B1736;
+  --aether-surface: #111B38;
+  --aether-elevated: #192842;
+  --aether-text: #FFF8E7;
+  --aether-muted: #BAC9DB;
+  --aether-border: #42516A;
+  --aether-control-border: #8396AE;
+  --aether-primary: #00FFFF;
+  --aether-primary-text: #00022E;
+  --aether-primary-hover: #80FFFF;
+  --aether-primary-active: #00CCCC;
+  --aether-focus: #00FFFF;
+  --aether-link: #00FFFF;
+  --aether-selection: #233953;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #BAC9DB;
+  --aether-disabled-bg: #192842;
+  --aether-disabled-text: #BAC9DB;
+  --aether-info: #60A5FA;
+  --aether-creative: #A78BFA;
+  --aether-analytics: #2DD4BF;
+  --aether-success: #4ADE80;
+  --aether-warning: #FBBF24;
+  --aether-priority: #FFB86B;
+  --aether-error: #FB7185;
+  --aether-brand-frame: #A0A0A0;
+  --aether-brand-face: #00FFFF;
+  --aether-brand-background: #00022E;
+  --aether-ambient-accent: #FFB86B;
+}
+[data-atmosphere-theme="daylight"] {
+  color-scheme: light;
+  --aether-background: #FFF8E7;
+  --aether-nav: #00205B;
+  --aether-surface: #FFFFFF;
+  --aether-elevated: #FFFCF5;
+  --aether-text: #00022E;
+  --aether-muted: #475569;
+  --aether-border: #D8D2C4;
+  --aether-control-border: #737A85;
+  --aether-primary: #006A75;
+  --aether-primary-text: #FFFFFF;
+  --aether-primary-hover: #005560;
+  --aether-primary-active: #003D45;
+  --aether-focus: #006A75;
+  --aether-link: #006A75;
+  --aether-selection: #E6FFFF;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #AAB8D4;
+  --aether-disabled-bg: #F5ECD6;
+  --aether-disabled-text: #475569;
+  --aether-info: #1D4ED8;
+  --aether-creative: #6D28D9;
+  --aether-analytics: #0F766E;
+  --aether-success: #166534;
+  --aether-warning: #7A5C00;
+  --aether-priority: #A34B08;
+  --aether-error: #B91C1C;
+  --aether-brand-frame: #00022E;
+  --aether-brand-face: #006A75;
+  --aether-brand-background: #FFF8E7;
+  --aether-ambient-accent: #006A75;
+}
+[data-atmosphere-theme="obsidian"] {
+  color-scheme: dark;
+  --aether-background: #000000;
+  --aether-nav: #111113;
+  --aether-surface: #18181B;
+  --aether-elevated: #27272A;
+  --aether-text: #FFF8E7;
+  --aether-muted: #C1C2C8;
+  --aether-border: #424249;
+  --aether-control-border: #85858D;
+  --aether-primary: #00FFFF;
+  --aether-primary-text: #00022E;
+  --aether-primary-hover: #80FFFF;
+  --aether-primary-active: #00CCCC;
+  --aether-focus: #00FFFF;
+  --aether-link: #00FFFF;
+  --aether-selection: #27272A;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #C1C2C8;
+  --aether-disabled-bg: #27272A;
+  --aether-disabled-text: #C1C2C8;
+  --aether-info: #60A5FA;
+  --aether-creative: #A78BFA;
+  --aether-analytics: #2DD4BF;
+  --aether-success: #4ADE80;
+  --aether-warning: #FBBF24;
+  --aether-priority: #FFB86B;
+  --aether-error: #FB7185;
+  --aether-brand-frame: #A0A0A0;
+  --aether-brand-face: #00FFFF;
+  --aether-brand-background: #000000;
+  --aether-ambient-accent: #00FFFF;
+}
+
+/* Apply to a page or section. Static decoration sits behind content,
+   never behind opaque controls or card interiors. */
+.aether-atmosphere {
+  position: relative; isolation: isolate;
+  background: var(--aether-background, #00022E);
+  color: var(--aether-text, #FFF8E7);
+  --atmosphere-opacity: .38;
+  --atmosphere-max-opacity: 1;
+  --atmosphere-ink: var(--aether-ambient-accent, #00FFFF);
+  --atmosphere-faint: color-mix(in srgb, var(--atmosphere-ink) 19%, transparent);
+  --atmosphere-medium: color-mix(in srgb, var(--atmosphere-ink) 42%, transparent);
+}
+.aether-atmosphere::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit;
+  pointer-events: none; z-index: -1;
+  opacity: min(var(--atmosphere-opacity), var(--atmosphere-max-opacity));
+  background-repeat: no-repeat; background-position: center;
+}
+.aether-atmosphere[data-atmosphere-intensity="subtle"] { --atmosphere-opacity: .16; }
+.aether-atmosphere[data-atmosphere-intensity="balanced"] { --atmosphere-opacity: .38; }
+.aether-atmosphere[data-atmosphere-intensity="immersive"] { --atmosphere-opacity: .72; }
+.aether-atmosphere[data-atmosphere-intensity="full"] { --atmosphere-opacity: 1; }
+.aether-atmosphere[data-atmosphere-background="solid"]::before { background: none; }
+.aether-atmosphere[data-atmosphere-background="deep-space"]::before {
+  background-image: radial-gradient(circle at 0.71% 87.94%, color-mix(in srgb, var(--atmosphere-ink) 48%, transparent) 0.49px, transparent 1.09px),
+    radial-gradient(circle at 39.38% 76.13%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.43px, transparent 1.03px),
+    radial-gradient(circle at 92.10% 36.10%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.29px, transparent 0.89px),
+    radial-gradient(circle at 46.54% 56.24%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.51px, transparent 1.11px),
+    radial-gradient(circle at 7.81% 38.38%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.98px, transparent 1.58px),
+    radial-gradient(circle at 36.20% 43.76%, color-mix(in srgb, var(--atmosphere-ink) 48%, transparent) 1.02px, transparent 1.62px),
+    radial-gradient(circle at 17.01% 82.50%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.65px, transparent 1.25px),
+    radial-gradient(circle at 12.75% 6.61%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.49px, transparent 1.09px),
+    radial-gradient(circle at 15.56% 58.63%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.39px, transparent 0.99px),
+    radial-gradient(circle at 64.56% 51.17%, color-mix(in srgb, var(--aether-text) 20%, transparent) 1.03px, transparent 1.63px),
+    radial-gradient(circle at 28.46% 80.64%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.48px, transparent 1.08px),
+    radial-gradient(circle at 12.78% 76.85%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.67px, transparent 1.27px),
+    radial-gradient(circle at 46.57% 18.01%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 26.08% 53.04%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.27px, transparent 0.87px),
+    radial-gradient(circle at 77.81% 6.94%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.44px, transparent 1.04px),
+    radial-gradient(circle at 1.33% 73.11%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 89.38% 98.57%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.32px, transparent 0.92px),
+    radial-gradient(circle at 55.17% 81.83%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.34px, transparent 0.94px),
+    radial-gradient(circle at 13.25% 78.30%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.43px, transparent 1.03px),
+    radial-gradient(circle at 51.97% 38.97%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.78px, transparent 1.38px),
+    radial-gradient(circle at 79.09% 24.83%, color-mix(in srgb, var(--atmosphere-ink) 48%, transparent) 1.04px, transparent 1.64px),
+    radial-gradient(circle at 13.27% 98.12%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.32px, transparent 0.92px),
+    radial-gradient(circle at 83.00% 87.53%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.97px, transparent 1.57px),
+    radial-gradient(circle at 62.75% 19.85%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 73.98% 35.36%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 29.19% 34.13%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.45px, transparent 1.05px),
+    radial-gradient(circle at 26.33% 80.96%, color-mix(in srgb, var(--aether-text) 75%, transparent) 1.29px, transparent 1.89px),
+    radial-gradient(circle at 8.62% 97.49%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.29px, transparent 0.89px),
+    radial-gradient(circle at 7.68% 60.29%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.61px, transparent 1.21px),
+    radial-gradient(circle at 62.21% 67.51%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.63px, transparent 1.23px),
+    radial-gradient(circle at 78.48% 82.17%, color-mix(in srgb, var(--atmosphere-ink) 48%, transparent) 0.32px, transparent 0.92px),
+    radial-gradient(circle at 35.11% 36.89%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.45px, transparent 1.05px),
+    radial-gradient(circle at 10.41% 18.05%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.40px, transparent 1.00px),
+    radial-gradient(circle at 65.29% 41.37%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 8.53% 86.98%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 97.37% 54.78%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.57px, transparent 1.17px),
+    radial-gradient(circle at 96.63% 13.28%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.48px, transparent 1.08px),
+    radial-gradient(circle at 83.27% 76.42%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.56px, transparent 1.16px),
+    radial-gradient(circle at 29.38% 37.80%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.62px, transparent 1.22px),
+    radial-gradient(circle at 97.05% 99.27%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 62.92% 70.02%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 12.94% 76.29%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.50px, transparent 1.10px),
+    radial-gradient(circle at 31.22% 76.90%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.81px, transparent 1.41px),
+    radial-gradient(circle at 35.39% 24.26%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.74px, transparent 1.34px),
+    radial-gradient(circle at 48.82% 25.96%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.42px, transparent 1.02px),
+    radial-gradient(circle at 35.89% 69.60%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.44px, transparent 1.04px),
+    radial-gradient(circle at 20.15% 34.15%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.40px, transparent 1.00px),
+    radial-gradient(circle at 48.18% 56.65%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.34px, transparent 0.94px),
+    radial-gradient(circle at 48.79% 46.41%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.31px, transparent 0.91px),
+    radial-gradient(circle at 85.77% 86.50%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.27px, transparent 0.87px),
+    radial-gradient(circle at 12.04% 39.13%, color-mix(in srgb, var(--atmosphere-ink) 20%, transparent) 0.87px, transparent 1.47px),
+    radial-gradient(circle at 63.30% 90.03%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.64px, transparent 1.24px),
+    radial-gradient(circle at 26.70% 4.35%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.73px, transparent 1.33px),
+    radial-gradient(circle at 76.51% 55.90%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.39px, transparent 0.99px),
+    radial-gradient(circle at 75.61% 65.75%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 97.33% 96.20%, color-mix(in srgb, var(--atmosphere-ink) 48%, transparent) 0.81px, transparent 1.41px),
+    radial-gradient(circle at 63.09% 59.60%, color-mix(in srgb, var(--aether-text) 32%, transparent) 1.25px, transparent 1.85px),
+    radial-gradient(circle at 50.07% 36.56%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.50px, transparent 1.10px),
+    radial-gradient(circle at 69.67% 37.01%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.68px, transparent 1.28px),
+    radial-gradient(circle at 9.02% 80.59%, color-mix(in srgb, var(--aether-text) 20%, transparent) 1.32px, transparent 1.92px),
+    radial-gradient(circle at 69.31% 61.29%, color-mix(in srgb, var(--atmosphere-ink) 20%, transparent) 0.57px, transparent 1.17px),
+    radial-gradient(circle at 49.19% 84.32%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 89.56% 78.39%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.46px, transparent 1.06px),
+    radial-gradient(circle at 38.66% 15.41%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.51px, transparent 1.11px),
+    radial-gradient(circle at 72.20% 24.94%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.49px, transparent 1.09px),
+    radial-gradient(circle at 49.77% 36.80%, color-mix(in srgb, var(--atmosphere-ink) 20%, transparent) 0.48px, transparent 1.08px),
+    radial-gradient(circle at 61.75% 91.06%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.77px, transparent 1.37px),
+    radial-gradient(circle at 74.97% 50.64%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.44px, transparent 1.04px),
+    radial-gradient(circle at 33.91% 65.38%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.46px, transparent 1.06px),
+    radial-gradient(circle at 94.03% 77.69%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 23.97% 6.75%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.33px, transparent 0.93px),
+    radial-gradient(circle at 23.40% 48.57%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.69px, transparent 1.29px),
+    radial-gradient(circle at 6.59% 73.45%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.57px, transparent 1.17px),
+    radial-gradient(circle at 32.56% 13.88%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.56px, transparent 1.16px),
+    radial-gradient(circle at 46.91% 39.15%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 52.65% 98.31%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.67px, transparent 1.27px),
+    radial-gradient(circle at 85.06% 10.19%, color-mix(in srgb, var(--aether-text) 20%, transparent) 1.02px, transparent 1.62px),
+    radial-gradient(circle at 93.27% 46.45%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.42px, transparent 1.02px),
+    radial-gradient(circle at 79.11% 67.68%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.64px, transparent 1.24px),
+    radial-gradient(circle at 29.72% 77.07%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.82px, transparent 1.42px),
+    radial-gradient(circle at 40.78% 67.83%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 91.84% 36.99%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.42px, transparent 1.02px),
+    radial-gradient(circle at 24.26% 47.86%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.87px, transparent 1.47px),
+    radial-gradient(circle at 36.97% 84.05%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 14.58% 12.62%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.31px, transparent 0.91px),
+    radial-gradient(circle at 15.00% 88.41%, color-mix(in srgb, var(--atmosphere-ink) 75%, transparent) 0.47px, transparent 1.07px),
+    radial-gradient(circle at 38.71% 51.33%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.65px, transparent 1.25px),
+    radial-gradient(circle at 41.27% 64.93%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.44px, transparent 1.04px),
+    radial-gradient(circle at 2.15% 50.39%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.66px, transparent 1.26px),
+    radial-gradient(circle at 10.53% 79.62%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.29px, transparent 0.89px),
+    radial-gradient(circle at 59.51% 1.93%, color-mix(in srgb, var(--atmosphere-ink) 20%, transparent) 0.61px, transparent 1.21px),
+    radial-gradient(circle at 77.64% 6.70%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.62px, transparent 1.22px),
+    radial-gradient(circle at 91.39% 49.66%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 45.33% 15.66%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 83.82% 64.94%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.32px, transparent 0.92px),
+    radial-gradient(circle at 50.19% 41.97%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 7.05% 54.87%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 80.14% 20.24%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.74px, transparent 1.34px),
+    radial-gradient(circle at 52.39% 25.09%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.79px, transparent 1.39px),
+    radial-gradient(circle at 48.12% 11.54%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.69px, transparent 1.29px),
+    radial-gradient(circle at 35.94% 12.17%, color-mix(in srgb, var(--atmosphere-ink) 20%, transparent) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 24.39% 87.51%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.34px, transparent 0.94px),
+    radial-gradient(circle at 36.75% 47.22%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 39.37% 37.71%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.27px, transparent 0.87px),
+    radial-gradient(circle at 26.83% 42.82%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.67px, transparent 1.27px),
+    radial-gradient(circle at 9.15% 51.79%, color-mix(in srgb, var(--atmosphere-ink) 48%, transparent) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 30.29% 67.75%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.29px, transparent 0.89px),
+    radial-gradient(circle at 1.66% 66.80%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 2.70% 4.43%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.90px, transparent 1.50px),
+    radial-gradient(circle at 68.62% 45.86%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.59px, transparent 1.19px),
+    radial-gradient(circle at 94.56% 6.57%, color-mix(in srgb, var(--atmosphere-ink) 48%, transparent) 0.67px, transparent 1.27px),
+    radial-gradient(circle at 84.70% 64.35%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.33px, transparent 0.93px),
+    radial-gradient(circle at 54.90% 3.84%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.43px, transparent 1.03px),
+    radial-gradient(circle at 92.62% 81.86%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 43.06% 36.22%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 17.02% 9.82%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.29px, transparent 0.89px),
+    radial-gradient(circle at 94.41% 31.99%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.31px, transparent 0.91px),
+    radial-gradient(circle at 8.35% 10.94%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 82.83% 32.61%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.66px, transparent 1.26px),
+    radial-gradient(circle at 55.39% 93.23%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.45px, transparent 1.05px),
+    radial-gradient(circle at 11.69% 6.85%, color-mix(in srgb, var(--atmosphere-ink) 20%, transparent) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 34.37% 89.01%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 20.13% 81.15%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.64px, transparent 1.24px),
+    radial-gradient(circle at 74.34% 13.08%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 98.03% 56.88%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.49px, transparent 1.09px),
+    radial-gradient(circle at 67.32% 99.02%, color-mix(in srgb, var(--atmosphere-ink) 48%, transparent) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 1.76% 68.40%, color-mix(in srgb, var(--aether-text) 48%, transparent) 1.10px, transparent 1.70px),
+    radial-gradient(circle at 16.38% 83.36%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.33px, transparent 0.93px),
+    radial-gradient(circle at 83.38% 67.35%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.63px, transparent 1.23px),
+    radial-gradient(circle at 68.12% 58.31%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 7.04% 27.70%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 58.96% 50.96%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 10.02% 22.41%, color-mix(in srgb, var(--aether-text) 32%, transparent) 1.19px, transparent 1.79px),
+    radial-gradient(circle at 79.43% 37.07%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.43px, transparent 1.03px),
+    radial-gradient(circle at 3.83% 44.31%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.92px, transparent 1.52px),
+    radial-gradient(circle at 3.72% 30.68%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.93px, transparent 1.53px),
+    radial-gradient(circle at 90.87% 79.42%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.91px, transparent 1.51px),
+    radial-gradient(circle at 19.75% 39.11%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.33px, transparent 0.93px),
+    radial-gradient(circle at 96.09% 28.78%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.72px, transparent 1.32px),
+    radial-gradient(circle at 13.31% 54.56%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.98px, transparent 1.58px),
+    radial-gradient(circle at 3.49% 30.67%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.64px, transparent 1.24px),
+    radial-gradient(circle at 0.93% 25.52%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.31px, transparent 0.91px),
+    radial-gradient(circle at 66.30% 94.62%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.77px, transparent 1.37px),
+    radial-gradient(circle at 6.52% 59.30%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.59px, transparent 1.19px),
+    radial-gradient(circle at 35.28% 98.25%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.68px, transparent 1.28px),
+    radial-gradient(circle at 98.59% 49.37%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.43px, transparent 1.03px),
+    radial-gradient(circle at 65.94% 74.88%, color-mix(in srgb, var(--aether-text) 48%, transparent) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 53.04% 0.58%, color-mix(in srgb, var(--aether-text) 32%, transparent) 1.00px, transparent 1.60px),
+    radial-gradient(circle at 3.19% 96.22%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 7.50% 31.11%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.57px, transparent 1.17px),
+    radial-gradient(circle at 51.57% 64.73%, color-mix(in srgb, var(--atmosphere-ink) 32%, transparent) 0.34px, transparent 0.94px),
+    radial-gradient(circle at 99.14% 76.56%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.46px, transparent 1.06px),
+    radial-gradient(circle at 79.90% 63.07%, color-mix(in srgb, var(--aether-text) 75%, transparent) 0.73px, transparent 1.33px),
+    radial-gradient(circle at 52.65% 35.93%, color-mix(in srgb, var(--aether-text) 32%, transparent) 0.42px, transparent 1.02px),
+    radial-gradient(circle at 97.48% 39.37%, color-mix(in srgb, var(--aether-text) 20%, transparent) 0.70px, transparent 1.30px),
+    radial-gradient(circle at 70.03% 59.53%, color-mix(in srgb, var(--atmosphere-ink) 48%, transparent) 0.40px, transparent 1.00px);
+  background-size: 100% 100%; background-position: center; background-repeat: no-repeat;
+}
+.aether-atmosphere[data-atmosphere-background="orbits"]::before {
+ background-image: repeating-radial-gradient(ellipse 37% 22% at 83% 58%, transparent 0 49px,var(--atmosphere-medium) 50px 51px,transparent 52px 79px),
+ radial-gradient(ellipse at 83% 58%,var(--atmosphere-faint),transparent 58%);
+ mask-image: linear-gradient(90deg,transparent,#000 45%);
+}
+.aether-atmosphere[data-atmosphere-background="quantum-field"]::before {
+ background-image: radial-gradient(circle, var(--atmosphere-medium) 1px, transparent 1.5px),
+ radial-gradient(ellipse at 80% 60%,var(--atmosphere-faint),transparent 62%);
+ background-size: 26px 26px,100% 100%;background-repeat:repeat,no-repeat;
+ mask-image: linear-gradient(90deg,transparent 5%,#000 85%);
+}
+.aether-atmosphere[data-atmosphere-background="event-horizon"]::before {
+ background-image: radial-gradient(ellipse 28% 49% at 79% 55%, var(--aether-background) 0 48%,var(--atmosphere-medium) 49% 50%,var(--atmosphere-faint) 51% 53%,transparent 71%),
+ radial-gradient(ellipse at 79% 55%,var(--atmosphere-faint),transparent 62%);
+}
+.aether-atmosphere[data-atmosphere-background="scientific-grid"]::before {
+ background-image: linear-gradient(to right,var(--atmosphere-faint) 1px,transparent 1px),
+ linear-gradient(to bottom,var(--atmosphere-faint) 1px,transparent 1px),
+ linear-gradient(to right,var(--atmosphere-medium) 1px,transparent 1px),
+ linear-gradient(to bottom,var(--atmosphere-medium) 1px,transparent 1px);
+ background-size: 24px 24px,24px 24px,120px 120px,120px 120px; background-repeat: repeat;
+}
+.aether-atmosphere[data-atmosphere-background="telemetry-grid"]::before {
+ background-image: repeating-linear-gradient(0deg,transparent 0 20px,var(--atmosphere-faint) 21px 22px,transparent 23px 44px),
+ repeating-linear-gradient(90deg,transparent 0 68px,var(--atmosphere-faint) 69px 70px,transparent 71px 96px),
+ linear-gradient(112deg,transparent 0 70%,var(--atmosphere-faint) 70.2% 70.45%,transparent 70.6% 74%,var(--atmosphere-faint) 74.2% 74.4%,transparent 74.6%);
+ mask-image: linear-gradient(90deg,transparent 30%,rgba(0,0,0,.4) 65%,rgba(0,0,0,.65) 100%);
+}
+.aether-atmosphere[data-atmosphere-background="cosmic-web"] { --atmosphere-art-dark: url("backgrounds/cosmic-web.webp"); --atmosphere-art-light: url("backgrounds/cosmic-web-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="cosmic-web"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="cosmic-web"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="cosmic-web"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="cosmic-web"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="cosmic-web"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="cosmic-web"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="spacetime"] { --atmosphere-art-dark: url("backgrounds/spacetime.webp"); --atmosphere-art-light: url("backgrounds/spacetime-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="spacetime"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="spacetime"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="spacetime"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="spacetime"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="spacetime"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="spacetime"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="race-dynamics"] { --atmosphere-art-dark: url("backgrounds/race-dynamics.webp"); --atmosphere-art-light: url("backgrounds/race-dynamics-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="race-dynamics"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="race-dynamics"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="race-dynamics"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="race-dynamics"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="race-dynamics"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="race-dynamics"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="galactic-spiral"] { --atmosphere-art-dark: url("backgrounds/galactic-spiral.webp"); --atmosphere-art-light: url("backgrounds/galactic-spiral-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="galactic-spiral"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="galactic-spiral"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="galactic-spiral"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="galactic-spiral"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="galactic-spiral"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="galactic-spiral"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="stellar-cartography"] { --atmosphere-art-dark: url("backgrounds/stellar-cartography.webp"); --atmosphere-art-light: url("backgrounds/stellar-cartography-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="stellar-cartography"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="stellar-cartography"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="stellar-cartography"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="stellar-cartography"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="stellar-cartography"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="stellar-cartography"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="aerodynamic-flow"] { --atmosphere-art-dark: url("backgrounds/aerodynamic-flow.webp"); --atmosphere-art-light: url("backgrounds/aerodynamic-flow-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="aerodynamic-flow"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="aerodynamic-flow"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="aerodynamic-flow"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="aerodynamic-flow"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="aerodynamic-flow"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="aerodynamic-flow"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="latent-space"] { --atmosphere-art-dark: url("backgrounds/latent-space.webp"); --atmosphere-art-light: url("backgrounds/latent-space-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="latent-space"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="latent-space"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="latent-space"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="latent-space"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="latent-space"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="latent-space"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="neural-topology"] { --atmosphere-art-dark: url("backgrounds/neural-topology.webp"); --atmosphere-art-light: url("backgrounds/neural-topology-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="neural-topology"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="neural-topology"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="neural-topology"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="neural-topology"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="neural-topology"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="neural-topology"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="spectral-analysis"] { --atmosphere-art-dark: url("backgrounds/spectral-analysis.webp"); --atmosphere-art-light: url("backgrounds/spectral-analysis-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="spectral-analysis"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="spectral-analysis"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="spectral-analysis"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="spectral-analysis"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="spectral-analysis"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="spectral-analysis"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="tensor-field"] { --atmosphere-art-dark: url("backgrounds/tensor-field.webp"); --atmosphere-art-light: url("backgrounds/tensor-field-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="tensor-field"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="tensor-field"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="tensor-field"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="tensor-field"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="tensor-field"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="tensor-field"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="phase-space"] { --atmosphere-art-dark: url("backgrounds/phase-space.webp"); --atmosphere-art-light: url("backgrounds/phase-space-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="phase-space"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="phase-space"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="phase-space"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="phase-space"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="phase-space"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="phase-space"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="phase-portrait"] { --atmosphere-art-dark: url("backgrounds/phase-portrait.webp"); --atmosphere-art-light: url("backgrounds/phase-portrait-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="phase-portrait"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="phase-portrait"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="phase-portrait"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="phase-portrait"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="phase-portrait"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="phase-portrait"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="dark-halo"] { --atmosphere-art-dark: url("backgrounds/dark-halo.webp"); --atmosphere-art-light: url("backgrounds/dark-halo-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="dark-halo"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="dark-halo"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="dark-halo"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="dark-halo"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="dark-halo"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="dark-halo"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="gravitational-lensing"] { --atmosphere-art-dark: url("backgrounds/gravitational-lensing.webp"); --atmosphere-art-light: url("backgrounds/gravitational-lensing-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="gravitational-lensing"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="gravitational-lensing"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="gravitational-lensing"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="gravitational-lensing"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="gravitational-lensing"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="gravitational-lensing"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+.aether-atmosphere[data-atmosphere-background="matter-density"] { --atmosphere-art-dark: url("backgrounds/matter-density.webp"); --atmosphere-art-light: url("backgrounds/matter-density-light.webp"); }
+.aether-atmosphere[data-atmosphere-background="matter-density"]::before { background-image: var(--atmosphere-art-dark); background-size: cover; background-position: right center; }
+.aether-atmosphere[data-atmosphere-background="matter-density"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])::before, .aether-atmosphere[data-atmosphere-background="matter-density"][data-atmosphere-artwork="light"]::before { background-image: var(--atmosphere-art-light); }
+.aether-atmosphere[data-atmosphere-background="matter-density"][data-atmosphere-artwork="dark"]::before { background-image: var(--atmosphere-art-dark); }
+.aether-atmosphere[data-atmosphere-background="matter-density"]:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"])[data-atmosphere-artwork="dark"], .aether-atmosphere[data-atmosphere-background="matter-density"]:not(:is([data-atmosphere-theme="solar"],[data-atmosphere-theme="daylight"]))[data-atmosphere-artwork="light"] { --atmosphere-max-opacity: .33; }
+@supports not (color: color-mix(in srgb, #000, #fff)) {
+ .aether-atmosphere { --atmosphere-faint: rgba(113,131,163,.16); --atmosphere-medium: rgba(113,131,163,.28); }
+  .aether-atmosphere[data-atmosphere-background="deep-space"]::before { background-image: radial-gradient(circle at 0.71% 87.94%, rgba(113,131,163,0.48) 0.49px, transparent 1.09px),
+    radial-gradient(circle at 39.38% 76.13%, rgba(113,131,163,0.32) 0.43px, transparent 1.03px),
+    radial-gradient(circle at 92.10% 36.10%, rgba(113,131,163,0.20) 0.29px, transparent 0.89px),
+    radial-gradient(circle at 46.54% 56.24%, rgba(113,131,163,0.32) 0.51px, transparent 1.11px),
+    radial-gradient(circle at 7.81% 38.38%, rgba(113,131,163,0.20) 0.98px, transparent 1.58px),
+    radial-gradient(circle at 36.20% 43.76%, rgba(113,131,163,0.48) 1.02px, transparent 1.62px),
+    radial-gradient(circle at 17.01% 82.50%, rgba(113,131,163,0.20) 0.65px, transparent 1.25px),
+    radial-gradient(circle at 12.75% 6.61%, rgba(113,131,163,0.32) 0.49px, transparent 1.09px),
+    radial-gradient(circle at 15.56% 58.63%, rgba(113,131,163,0.75) 0.39px, transparent 0.99px),
+    radial-gradient(circle at 64.56% 51.17%, rgba(113,131,163,0.20) 1.03px, transparent 1.63px),
+    radial-gradient(circle at 28.46% 80.64%, rgba(113,131,163,0.32) 0.48px, transparent 1.08px),
+    radial-gradient(circle at 12.78% 76.85%, rgba(113,131,163,0.75) 0.67px, transparent 1.27px),
+    radial-gradient(circle at 46.57% 18.01%, rgba(113,131,163,0.48) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 26.08% 53.04%, rgba(113,131,163,0.32) 0.27px, transparent 0.87px),
+    radial-gradient(circle at 77.81% 6.94%, rgba(113,131,163,0.48) 0.44px, transparent 1.04px),
+    radial-gradient(circle at 1.33% 73.11%, rgba(113,131,163,0.32) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 89.38% 98.57%, rgba(113,131,163,0.32) 0.32px, transparent 0.92px),
+    radial-gradient(circle at 55.17% 81.83%, rgba(113,131,163,0.20) 0.34px, transparent 0.94px),
+    radial-gradient(circle at 13.25% 78.30%, rgba(113,131,163,0.48) 0.43px, transparent 1.03px),
+    radial-gradient(circle at 51.97% 38.97%, rgba(113,131,163,0.32) 0.78px, transparent 1.38px),
+    radial-gradient(circle at 79.09% 24.83%, rgba(113,131,163,0.48) 1.04px, transparent 1.64px),
+    radial-gradient(circle at 13.27% 98.12%, rgba(113,131,163,0.32) 0.32px, transparent 0.92px),
+    radial-gradient(circle at 83.00% 87.53%, rgba(113,131,163,0.32) 0.97px, transparent 1.57px),
+    radial-gradient(circle at 62.75% 19.85%, rgba(113,131,163,0.20) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 73.98% 35.36%, rgba(113,131,163,0.48) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 29.19% 34.13%, rgba(113,131,163,0.32) 0.45px, transparent 1.05px),
+    radial-gradient(circle at 26.33% 80.96%, rgba(113,131,163,0.75) 1.29px, transparent 1.89px),
+    radial-gradient(circle at 8.62% 97.49%, rgba(113,131,163,0.32) 0.29px, transparent 0.89px),
+    radial-gradient(circle at 7.68% 60.29%, rgba(113,131,163,0.48) 0.61px, transparent 1.21px),
+    radial-gradient(circle at 62.21% 67.51%, rgba(113,131,163,0.20) 0.63px, transparent 1.23px),
+    radial-gradient(circle at 78.48% 82.17%, rgba(113,131,163,0.48) 0.32px, transparent 0.92px),
+    radial-gradient(circle at 35.11% 36.89%, rgba(113,131,163,0.48) 0.45px, transparent 1.05px),
+    radial-gradient(circle at 10.41% 18.05%, rgba(113,131,163,0.32) 0.40px, transparent 1.00px),
+    radial-gradient(circle at 65.29% 41.37%, rgba(113,131,163,0.48) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 8.53% 86.98%, rgba(113,131,163,0.20) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 97.37% 54.78%, rgba(113,131,163,0.32) 0.57px, transparent 1.17px),
+    radial-gradient(circle at 96.63% 13.28%, rgba(113,131,163,0.32) 0.48px, transparent 1.08px),
+    radial-gradient(circle at 83.27% 76.42%, rgba(113,131,163,0.20) 0.56px, transparent 1.16px),
+    radial-gradient(circle at 29.38% 37.80%, rgba(113,131,163,0.20) 0.62px, transparent 1.22px),
+    radial-gradient(circle at 97.05% 99.27%, rgba(113,131,163,0.20) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 62.92% 70.02%, rgba(113,131,163,0.32) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 12.94% 76.29%, rgba(113,131,163,0.32) 0.50px, transparent 1.10px),
+    radial-gradient(circle at 31.22% 76.90%, rgba(113,131,163,0.48) 0.81px, transparent 1.41px),
+    radial-gradient(circle at 35.39% 24.26%, rgba(113,131,163,0.48) 0.74px, transparent 1.34px),
+    radial-gradient(circle at 48.82% 25.96%, rgba(113,131,163,0.48) 0.42px, transparent 1.02px),
+    radial-gradient(circle at 35.89% 69.60%, rgba(113,131,163,0.32) 0.44px, transparent 1.04px),
+    radial-gradient(circle at 20.15% 34.15%, rgba(113,131,163,0.20) 0.40px, transparent 1.00px),
+    radial-gradient(circle at 48.18% 56.65%, rgba(113,131,163,0.75) 0.34px, transparent 0.94px),
+    radial-gradient(circle at 48.79% 46.41%, rgba(113,131,163,0.32) 0.31px, transparent 0.91px),
+    radial-gradient(circle at 85.77% 86.50%, rgba(113,131,163,0.32) 0.27px, transparent 0.87px),
+    radial-gradient(circle at 12.04% 39.13%, rgba(113,131,163,0.20) 0.87px, transparent 1.47px),
+    radial-gradient(circle at 63.30% 90.03%, rgba(113,131,163,0.32) 0.64px, transparent 1.24px),
+    radial-gradient(circle at 26.70% 4.35%, rgba(113,131,163,0.20) 0.73px, transparent 1.33px),
+    radial-gradient(circle at 76.51% 55.90%, rgba(113,131,163,0.20) 0.39px, transparent 0.99px),
+    radial-gradient(circle at 75.61% 65.75%, rgba(113,131,163,0.32) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 97.33% 96.20%, rgba(113,131,163,0.48) 0.81px, transparent 1.41px),
+    radial-gradient(circle at 63.09% 59.60%, rgba(113,131,163,0.32) 1.25px, transparent 1.85px),
+    radial-gradient(circle at 50.07% 36.56%, rgba(113,131,163,0.32) 0.50px, transparent 1.10px),
+    radial-gradient(circle at 69.67% 37.01%, rgba(113,131,163,0.48) 0.68px, transparent 1.28px),
+    radial-gradient(circle at 9.02% 80.59%, rgba(113,131,163,0.20) 1.32px, transparent 1.92px),
+    radial-gradient(circle at 69.31% 61.29%, rgba(113,131,163,0.20) 0.57px, transparent 1.17px),
+    radial-gradient(circle at 49.19% 84.32%, rgba(113,131,163,0.48) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 89.56% 78.39%, rgba(113,131,163,0.32) 0.46px, transparent 1.06px),
+    radial-gradient(circle at 38.66% 15.41%, rgba(113,131,163,0.32) 0.51px, transparent 1.11px),
+    radial-gradient(circle at 72.20% 24.94%, rgba(113,131,163,0.20) 0.49px, transparent 1.09px),
+    radial-gradient(circle at 49.77% 36.80%, rgba(113,131,163,0.20) 0.48px, transparent 1.08px),
+    radial-gradient(circle at 61.75% 91.06%, rgba(113,131,163,0.32) 0.77px, transparent 1.37px),
+    radial-gradient(circle at 74.97% 50.64%, rgba(113,131,163,0.32) 0.44px, transparent 1.04px),
+    radial-gradient(circle at 33.91% 65.38%, rgba(113,131,163,0.75) 0.46px, transparent 1.06px),
+    radial-gradient(circle at 94.03% 77.69%, rgba(113,131,163,0.20) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 23.97% 6.75%, rgba(113,131,163,0.32) 0.33px, transparent 0.93px),
+    radial-gradient(circle at 23.40% 48.57%, rgba(113,131,163,0.75) 0.69px, transparent 1.29px),
+    radial-gradient(circle at 6.59% 73.45%, rgba(113,131,163,0.32) 0.57px, transparent 1.17px),
+    radial-gradient(circle at 32.56% 13.88%, rgba(113,131,163,0.32) 0.56px, transparent 1.16px),
+    radial-gradient(circle at 46.91% 39.15%, rgba(113,131,163,0.32) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 52.65% 98.31%, rgba(113,131,163,0.32) 0.67px, transparent 1.27px),
+    radial-gradient(circle at 85.06% 10.19%, rgba(113,131,163,0.20) 1.02px, transparent 1.62px),
+    radial-gradient(circle at 93.27% 46.45%, rgba(113,131,163,0.32) 0.42px, transparent 1.02px),
+    radial-gradient(circle at 79.11% 67.68%, rgba(113,131,163,0.20) 0.64px, transparent 1.24px),
+    radial-gradient(circle at 29.72% 77.07%, rgba(113,131,163,0.48) 0.82px, transparent 1.42px),
+    radial-gradient(circle at 40.78% 67.83%, rgba(113,131,163,0.32) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 91.84% 36.99%, rgba(113,131,163,0.32) 0.42px, transparent 1.02px),
+    radial-gradient(circle at 24.26% 47.86%, rgba(113,131,163,0.75) 0.87px, transparent 1.47px),
+    radial-gradient(circle at 36.97% 84.05%, rgba(113,131,163,0.48) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 14.58% 12.62%, rgba(113,131,163,0.48) 0.31px, transparent 0.91px),
+    radial-gradient(circle at 15.00% 88.41%, rgba(113,131,163,0.75) 0.47px, transparent 1.07px),
+    radial-gradient(circle at 38.71% 51.33%, rgba(113,131,163,0.75) 0.65px, transparent 1.25px),
+    radial-gradient(circle at 41.27% 64.93%, rgba(113,131,163,0.48) 0.44px, transparent 1.04px),
+    radial-gradient(circle at 2.15% 50.39%, rgba(113,131,163,0.32) 0.66px, transparent 1.26px),
+    radial-gradient(circle at 10.53% 79.62%, rgba(113,131,163,0.20) 0.29px, transparent 0.89px),
+    radial-gradient(circle at 59.51% 1.93%, rgba(113,131,163,0.20) 0.61px, transparent 1.21px),
+    radial-gradient(circle at 77.64% 6.70%, rgba(113,131,163,0.32) 0.62px, transparent 1.22px),
+    radial-gradient(circle at 91.39% 49.66%, rgba(113,131,163,0.32) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 45.33% 15.66%, rgba(113,131,163,0.32) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 83.82% 64.94%, rgba(113,131,163,0.75) 0.32px, transparent 0.92px),
+    radial-gradient(circle at 50.19% 41.97%, rgba(113,131,163,0.32) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 7.05% 54.87%, rgba(113,131,163,0.20) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 80.14% 20.24%, rgba(113,131,163,0.32) 0.74px, transparent 1.34px),
+    radial-gradient(circle at 52.39% 25.09%, rgba(113,131,163,0.75) 0.79px, transparent 1.39px),
+    radial-gradient(circle at 48.12% 11.54%, rgba(113,131,163,0.20) 0.69px, transparent 1.29px),
+    radial-gradient(circle at 35.94% 12.17%, rgba(113,131,163,0.20) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 24.39% 87.51%, rgba(113,131,163,0.48) 0.34px, transparent 0.94px),
+    radial-gradient(circle at 36.75% 47.22%, rgba(113,131,163,0.48) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 39.37% 37.71%, rgba(113,131,163,0.32) 0.27px, transparent 0.87px),
+    radial-gradient(circle at 26.83% 42.82%, rgba(113,131,163,0.48) 0.67px, transparent 1.27px),
+    radial-gradient(circle at 9.15% 51.79%, rgba(113,131,163,0.48) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 30.29% 67.75%, rgba(113,131,163,0.48) 0.29px, transparent 0.89px),
+    radial-gradient(circle at 1.66% 66.80%, rgba(113,131,163,0.48) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 2.70% 4.43%, rgba(113,131,163,0.20) 0.90px, transparent 1.50px),
+    radial-gradient(circle at 68.62% 45.86%, rgba(113,131,163,0.32) 0.59px, transparent 1.19px),
+    radial-gradient(circle at 94.56% 6.57%, rgba(113,131,163,0.48) 0.67px, transparent 1.27px),
+    radial-gradient(circle at 84.70% 64.35%, rgba(113,131,163,0.20) 0.33px, transparent 0.93px),
+    radial-gradient(circle at 54.90% 3.84%, rgba(113,131,163,0.20) 0.43px, transparent 1.03px),
+    radial-gradient(circle at 92.62% 81.86%, rgba(113,131,163,0.48) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 43.06% 36.22%, rgba(113,131,163,0.48) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 17.02% 9.82%, rgba(113,131,163,0.32) 0.29px, transparent 0.89px),
+    radial-gradient(circle at 94.41% 31.99%, rgba(113,131,163,0.48) 0.31px, transparent 0.91px),
+    radial-gradient(circle at 8.35% 10.94%, rgba(113,131,163,0.32) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 82.83% 32.61%, rgba(113,131,163,0.48) 0.66px, transparent 1.26px),
+    radial-gradient(circle at 55.39% 93.23%, rgba(113,131,163,0.48) 0.45px, transparent 1.05px),
+    radial-gradient(circle at 11.69% 6.85%, rgba(113,131,163,0.20) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 34.37% 89.01%, rgba(113,131,163,0.32) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 20.13% 81.15%, rgba(113,131,163,0.32) 0.64px, transparent 1.24px),
+    radial-gradient(circle at 74.34% 13.08%, rgba(113,131,163,0.48) 0.26px, transparent 0.86px),
+    radial-gradient(circle at 98.03% 56.88%, rgba(113,131,163,0.48) 0.49px, transparent 1.09px),
+    radial-gradient(circle at 67.32% 99.02%, rgba(113,131,163,0.48) 0.28px, transparent 0.88px),
+    radial-gradient(circle at 1.76% 68.40%, rgba(113,131,163,0.48) 1.10px, transparent 1.70px),
+    radial-gradient(circle at 16.38% 83.36%, rgba(113,131,163,0.48) 0.33px, transparent 0.93px),
+    radial-gradient(circle at 83.38% 67.35%, rgba(113,131,163,0.32) 0.63px, transparent 1.23px),
+    radial-gradient(circle at 68.12% 58.31%, rgba(113,131,163,0.20) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 7.04% 27.70%, rgba(113,131,163,0.32) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 58.96% 50.96%, rgba(113,131,163,0.32) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 10.02% 22.41%, rgba(113,131,163,0.32) 1.19px, transparent 1.79px),
+    radial-gradient(circle at 79.43% 37.07%, rgba(113,131,163,0.48) 0.43px, transparent 1.03px),
+    radial-gradient(circle at 3.83% 44.31%, rgba(113,131,163,0.32) 0.92px, transparent 1.52px),
+    radial-gradient(circle at 3.72% 30.68%, rgba(113,131,163,0.32) 0.93px, transparent 1.53px),
+    radial-gradient(circle at 90.87% 79.42%, rgba(113,131,163,0.32) 0.91px, transparent 1.51px),
+    radial-gradient(circle at 19.75% 39.11%, rgba(113,131,163,0.75) 0.33px, transparent 0.93px),
+    radial-gradient(circle at 96.09% 28.78%, rgba(113,131,163,0.48) 0.72px, transparent 1.32px),
+    radial-gradient(circle at 13.31% 54.56%, rgba(113,131,163,0.32) 0.98px, transparent 1.58px),
+    radial-gradient(circle at 3.49% 30.67%, rgba(113,131,163,0.32) 0.64px, transparent 1.24px),
+    radial-gradient(circle at 0.93% 25.52%, rgba(113,131,163,0.20) 0.31px, transparent 0.91px),
+    radial-gradient(circle at 66.30% 94.62%, rgba(113,131,163,0.20) 0.77px, transparent 1.37px),
+    radial-gradient(circle at 6.52% 59.30%, rgba(113,131,163,0.32) 0.59px, transparent 1.19px),
+    radial-gradient(circle at 35.28% 98.25%, rgba(113,131,163,0.75) 0.68px, transparent 1.28px),
+    radial-gradient(circle at 98.59% 49.37%, rgba(113,131,163,0.32) 0.43px, transparent 1.03px),
+    radial-gradient(circle at 65.94% 74.88%, rgba(113,131,163,0.48) 0.30px, transparent 0.90px),
+    radial-gradient(circle at 53.04% 0.58%, rgba(113,131,163,0.32) 1.00px, transparent 1.60px),
+    radial-gradient(circle at 3.19% 96.22%, rgba(113,131,163,0.32) 0.41px, transparent 1.01px),
+    radial-gradient(circle at 7.50% 31.11%, rgba(113,131,163,0.32) 0.57px, transparent 1.17px),
+    radial-gradient(circle at 51.57% 64.73%, rgba(113,131,163,0.32) 0.34px, transparent 0.94px),
+    radial-gradient(circle at 99.14% 76.56%, rgba(113,131,163,0.32) 0.46px, transparent 1.06px),
+    radial-gradient(circle at 79.90% 63.07%, rgba(113,131,163,0.75) 0.73px, transparent 1.33px),
+    radial-gradient(circle at 52.65% 35.93%, rgba(113,131,163,0.32) 0.42px, transparent 1.02px),
+    radial-gradient(circle at 97.48% 39.37%, rgba(113,131,163,0.20) 0.70px, transparent 1.30px),
+    radial-gradient(circle at 70.03% 59.53%, rgba(113,131,163,0.48) 0.40px, transparent 1.00px); }
+}
+@media print {
+ .aether-atmosphere::before { display: none; }
+}

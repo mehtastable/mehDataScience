@@ -1,0 +1,313 @@
+/* mehtastable Aether 2.3.0 | Semantic design tokens */
+:root {
+  --aether-color-dark-navy: #00022E;
+  --aether-color-navy: #00205B;
+  --aether-color-cosmic-latte: #FFF8E7;
+  --aether-color-cyan: #00FFFF;
+  --aether-color-silver: #A0A0A0;
+  --aether-color-midnight-slate: #10183D;
+  --aether-color-deep-ocean: #132B55;
+  --aether-color-steel-navy: #365078;
+  --aether-color-mist-blue: #AAB8D4;
+  --aether-color-slate-gray: #475569;
+  --aether-color-warm-stone: #D8D2C4;
+  --aether-color-white: #FFFFFF;
+  --aether-color-dark-control: #7183A3;
+  --aether-color-light-control: #737A85;
+
+  --aether-scale-navy-1: #E8EDF6;
+  --aether-scale-navy-2: #BCCCE6;
+  --aether-scale-navy-3: #8CA4CC;
+  --aether-scale-navy-4: #5275AC;
+  --aether-scale-navy-5: #254780;
+  --aether-scale-navy-6: #00205B;
+  --aether-scale-navy-7: #001A49;
+  --aether-scale-navy-8: #001437;
+  --aether-scale-navy-9: #000D25;
+
+  --aether-scale-dark-navy-1: #D9DAE5;
+  --aether-scale-dark-navy-2: #ADAFCC;
+  --aether-scale-dark-navy-3: #7F82AB;
+  --aether-scale-dark-navy-4: #515585;
+  --aether-scale-dark-navy-5: #282C60;
+  --aether-scale-dark-navy-6: #10133F;
+  --aether-scale-dark-navy-7: #00022E;
+  --aether-scale-dark-navy-8: #00011F;
+  --aether-scale-dark-navy-9: #000110;
+
+  --aether-scale-cosmic-latte-1: #FFFFFF;
+  --aether-scale-cosmic-latte-2: #FFFCF5;
+  --aether-scale-cosmic-latte-3: #FFF8E7;
+  --aether-scale-cosmic-latte-4: #F5ECD6;
+  --aether-scale-cosmic-latte-5: #E7DCC2;
+  --aether-scale-cosmic-latte-6: #CFC2A5;
+  --aether-scale-cosmic-latte-7: #AB9C7E;
+  --aether-scale-cosmic-latte-8: #80735A;
+  --aether-scale-cosmic-latte-9: #514837;
+
+  --aether-scale-cyan-1: #E6FFFF;
+  --aether-scale-cyan-2: #B3FFFF;
+  --aether-scale-cyan-3: #80FFFF;
+  --aether-scale-cyan-4: #40FFFF;
+  --aether-scale-cyan-5: #00FFFF;
+  --aether-scale-cyan-6: #00CCCC;
+  --aether-scale-cyan-7: #009999;
+  --aether-scale-cyan-8: #006A75;
+  --aether-scale-cyan-9: #003D45;
+
+  --aether-accent-cyan-dark: #00FFFF;
+  --aether-accent-cyan-light: #006A75;
+
+  --aether-accent-blue-dark: #60A5FA;
+  --aether-accent-blue-light: #1D4ED8;
+
+  --aether-accent-violet-dark: #A78BFA;
+  --aether-accent-violet-light: #6D28D9;
+
+  --aether-accent-teal-dark: #2DD4BF;
+  --aether-accent-teal-light: #0F766E;
+
+  --aether-accent-green-dark: #4ADE80;
+  --aether-accent-green-light: #166534;
+
+  --aether-accent-amber-dark: #FBBF24;
+  --aether-accent-amber-light: #7A5C00;
+
+  --aether-accent-orange-dark: #FFB86B;
+  --aether-accent-orange-light: #A34B08;
+
+  --aether-accent-rose-dark: #FB7185;
+  --aether-accent-rose-light: #B91C1C;
+
+  --aether-accent-orchid-dark: #F0ABFC;
+  --aether-accent-orchid-light: #86198F;
+
+  --aether-accent-lime-dark: #C8E65A;
+  --aether-accent-lime-light: #455A00;
+
+  --aether-accent-sky-dark: #7DD3FC;
+  --aether-accent-sky-light: #075985;
+  --aether-font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 600;
+  --aether-font-weight-bold: 700;
+  --aether-font-size-xs: 12px;
+  --aether-font-size-sm: 14px;
+  --aether-font-size-base: 16px;
+  --aether-font-size-md: 18px;
+  --aether-font-size-lg: 22px;
+  --aether-font-size-xl: 30px;
+  --aether-font-size-display: 36px;
+  --aether-font-weight-regular: 400;
+  --aether-font-weight-medium: 500;
+  --aether-font-weight-semibold: 600;
+  --aether-line-height: 1.55;
+  --aether-space-4: 4px;
+  --aether-space-8: 8px;
+  --aether-space-12: 12px;
+  --aether-space-16: 16px;
+  --aether-space-20: 20px;
+  --aether-space-24: 24px;
+  --aether-space-32: 32px;
+  --aether-space-40: 40px;
+  --aether-space-48: 48px;
+  --aether-space-56: 56px;
+  --aether-space-64: 64px;
+  --aether-radius-small: 4px;
+  --aether-radius-control: 8px;
+  --aether-radius-card: 12px;
+  --aether-radius-dialog: 16px;
+  --aether-radius-pill: 999px;
+  --aether-control-min-height: 44px;
+  --aether-page-max-width: 1440px;
+  --aether-sidebar-width: 244px;
+  --aether-breakpoint-compact: 760px;
+  --aether-duration-fast: 120ms;
+  --aether-duration-standard: 180ms;
+}
+:root, [data-aether-theme="midnight"] {
+  color-scheme: dark;
+  --aether-background: #00022E;
+  --aether-nav: #00205B;
+  --aether-surface: #10183D;
+  --aether-elevated: #132B55;
+  --aether-text: #FFF8E7;
+  --aether-muted: #AAB8D4;
+  --aether-border: #365078;
+  --aether-control-border: #7183A3;
+  --aether-primary: #00FFFF;
+  --aether-primary-text: #00022E;
+  --aether-primary-hover: #80FFFF;
+  --aether-primary-active: #00CCCC;
+  --aether-focus: #00FFFF;
+  --aether-link: #00FFFF;
+  --aether-selection: #132B55;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #AAB8D4;
+  --aether-disabled-bg: #132B55;
+  --aether-disabled-text: #AAB8D4;
+  --aether-info: #60A5FA;
+  --aether-creative: #A78BFA;
+  --aether-analytics: #2DD4BF;
+  --aether-success: #4ADE80;
+  --aether-warning: #FBBF24;
+  --aether-priority: #FFB86B;
+  --aether-error: #FB7185;
+}
+[data-aether-theme="daylight"] {
+  color-scheme: light;
+  --aether-background: #FFF8E7;
+  --aether-nav: #00205B;
+  --aether-surface: #FFFFFF;
+  --aether-elevated: #FFFCF5;
+  --aether-text: #00022E;
+  --aether-muted: #475569;
+  --aether-border: #D8D2C4;
+  --aether-control-border: #737A85;
+  --aether-primary: #006A75;
+  --aether-primary-text: #FFFFFF;
+  --aether-primary-hover: #005560;
+  --aether-primary-active: #003D45;
+  --aether-focus: #006A75;
+  --aether-link: #006A75;
+  --aether-selection: #E6FFFF;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #AAB8D4;
+  --aether-disabled-bg: #F5ECD6;
+  --aether-disabled-text: #475569;
+  --aether-info: #1D4ED8;
+  --aether-creative: #6D28D9;
+  --aether-analytics: #0F766E;
+  --aether-success: #166534;
+  --aether-warning: #7A5C00;
+  --aether-priority: #A34B08;
+  --aether-error: #B91C1C;
+}
+[data-aether-theme="obsidian"] {
+  color-scheme: dark;
+  --aether-background: #000000;
+  --aether-nav: #111113;
+  --aether-surface: #18181B;
+  --aether-elevated: #27272A;
+  --aether-text: #FFF8E7;
+  --aether-muted: #C1C2C8;
+  --aether-border: #424249;
+  --aether-control-border: #85858D;
+  --aether-primary: #00FFFF;
+  --aether-primary-text: #00022E;
+  --aether-primary-hover: #80FFFF;
+  --aether-primary-active: #00CCCC;
+  --aether-focus: #00FFFF;
+  --aether-link: #00FFFF;
+  --aether-selection: #27272A;
+  --aether-nav-text: #FFF8E7;
+  --aether-nav-muted: #C1C2C8;
+  --aether-disabled-bg: #27272A;
+  --aether-disabled-text: #C1C2C8;
+  --aether-info: #60A5FA;
+  --aether-creative: #A78BFA;
+  --aether-analytics: #2DD4BF;
+  --aether-success: #4ADE80;
+  --aether-warning: #FBBF24;
+  --aether-priority: #FFB86B;
+  --aether-error: #FB7185;
+}
+
+/* Typeface selectors are independent of color theme. */
+[data-aether-font="ibm-plex-mono"] {
+  --aether-font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 600;
+}
+[data-aether-font="jetbrains-mono"] {
+  --aether-font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 600;
+}
+[data-aether-font="roboto-mono"] {
+  --aether-font-family: "Roboto Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 600;
+}
+[data-aether-font="space-mono"] {
+  --aether-font-family: "Space Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 700;
+}
+[data-aether-font="ibm-plex-sans"] {
+  --aether-font-family: "IBM Plex Sans", Arial, "Liberation Sans", sans-serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 600;
+}
+[data-aether-font="inter"] {
+  --aether-font-family: "Inter", Arial, "Liberation Sans", sans-serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 600;
+}
+[data-aether-font="roboto"] {
+  --aether-font-family: "Roboto", Arial, "Liberation Sans", sans-serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 600;
+}
+[data-aether-font="aptos"] {
+  --aether-font-family: "Aptos", Arial, "Liberation Sans", sans-serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 700;
+}
+[data-aether-font="arial"] {
+  --aether-font-family: "Arial", Arial, "Liberation Sans", sans-serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 700;
+}
+[data-aether-font="ibm-plex-serif"] {
+  --aether-font-family: "IBM Plex Serif", "Times New Roman", "Liberation Serif", serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 600;
+}
+[data-aether-font="times-new-roman"] {
+  --aether-font-family: "Times New Roman", "Times New Roman", "Liberation Serif", serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 700;
+}
+[data-aether-font="calibri"] {
+  --aether-font-family: "Calibri", Arial, "Liberation Sans", sans-serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 700;
+}
+[data-aether-font="cambria"] {
+  --aether-font-family: "Cambria", "Times New Roman", "Liberation Serif", serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 700;
+}
+[data-aether-font="georgia"] {
+  --aether-font-family: "Georgia", "Times New Roman", "Liberation Serif", serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 700;
+}
+[data-aether-font="source-sans-3"] {
+  --aether-font-family: "Source Sans 3", Arial, "Liberation Sans", sans-serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 600;
+}
+[data-aether-font="source-serif-4"] {
+  --aether-font-family: "Source Serif 4", "Times New Roman", "Liberation Serif", serif;
+  --aether-font-weight-body: 400;
+  --aether-font-weight-heading: 600;
+}
+
+/* Brand logo roles, for use on each theme page. Dark navigation uses signature SVG. */
+:root, [data-aether-theme="midnight"] {
+  --aether-brand-frame: #A0A0A0;
+  --aether-brand-face: #00FFFF;
+  --aether-brand-background: #00022E;
+}
+[data-aether-theme="daylight"] {
+  --aether-brand-frame: #00022E;
+  --aether-brand-face: #006A75;
+  --aether-brand-background: #FFF8E7;
+}
+[data-aether-theme="obsidian"] {
+  --aether-brand-frame: #A0A0A0;
+  --aether-brand-face: #00FFFF;
+  --aether-brand-background: #000000;
+}

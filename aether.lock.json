@@ -1,0 +1,27 @@
+{
+  "version": "2.3.0",
+  "synced": "2026-12-23T06:17:48",
+  "files": {
+    "aether/aether.css": "69069546fca35745af46a25fa5510bc02d3bb0680412256a1723b3af38e83c61",
+    "aether/meh-lockup.css": "fe1ca7121031f400305f42ff850e30fa7b718b57575c0974371479fafae8371e",
+    "brand/meh-datascience-mark-dark.svg": "205d7004a567f82b448d1956956e031ff5f4bc1abca7e198a9e193119f684240",
+    "brand/meh-datascience-mark-light.svg": "5af8b2cbe2932f6b57854aee42ac3481ded2b3cab5f4cce7b457aa645829bc4b",
+    "brand/meh-datascience-tile.svg": "77d104ca50b248ff6b40b89d278b7e0f561150f19d42ffb5de3378d9e19215ba",
+    "brand/meh-datascience-tile-micro.svg": "370651ec92de7c4e79aa475a140e7aa86fc7b6090a8138e1acac6138e7c9ff37",
+    "brand/meh-datascience-tile-square.svg": "c103d5c30b6e5f8bb3387f5ff2299866f9309515ccc9bb526f836efd7fac763c",
+    "brand/meh-datascience-lockup-dark.svg": "bdb5b6effe495dc265a75b1bbd74854816cc06ce6049a804bd15b70790a6d7e9",
+    "brand/meh-datascience-lockup-light.svg": "277a57656388f2ed31319b033f7c5a125a2f777be62b81a521dac113c53a40ee",
+    "brand/png/meh-datascience-lockup-dark.png": "e3beea92ceb8e6032a21561191c465c5be5b482138d93550f49be3a0bcf4202f",
+    "brand/png/meh-datascience-lockup-light.png": "3a6ca4b174bfc7bfbb0a32bc724f79b4951a569877f262c13567e7da6173dd76",
+    "brand/favicon.ico": "c15f4c702172b6fb4b8722e2a4a173112aee082f9e6eec94c8ed39406a42ae57",
+    "brand/meh-datascience-tile-light.svg": "2e950c6e9f7b37a015d95213e473681e7071fa5cba3976f0e354754b3b7901a2",
+    "brand/meh-datascience-favicon-16.svg": "7cdad2140edb25fa8b7eec32198f5533661ecfbae644c34d089545e8daa92d76",
+    "brand/png/meh-datascience-tile.png": "5af5ce2e12a77cbe06b96445ed58ec3958257a7a8d74922676df497e74a0d077",
+    "brand/png/meh-datascience-tile-180.png": "4de79a5143fad35b9ee552168763809c39bba33d100b30d80abdb9522b08c061",
+    "brand/png/meh-datascience-tile-192.png": "55f03127e99c93926229220132c0920e24fd759d73856d37365b7ab3c97c1f88",
+    "brand/png/meh-datascience-tile-micro.png": "169f3fec2b30db7ac600a6430ee4fc0d990ed52335010cdbea6a265ba458200d",
+    "brand/png/meh-datascience-favicon-16.png": "4945a055eae398a8ae66dfdbced75b3cc4f68193b73eff0a9797c3b97b88c18e",
+    "aether/aether-code.css": "ffa305e79537502596e9aa51eb124935c5918448f92be5cce63a8453e270f5bb",
+    "aether/aether-code.js": "e18df74ffa7e69fbbfb0f2c32ef999f7d70e44511c07d420655627ce8f033341"
+  }
+}

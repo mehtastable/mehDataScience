@@ -1,0 +1,95 @@
+{
+  "name": "meh.DataScience",
+  "follows": 2,
+  "copy": [
+    {
+      "from": "tokens/aether.css",
+      "to": "aether/aether.css"
+    },
+    {
+      "from": "code/aether-code.css",
+      "to": "aether/aether-code.css"
+    },
+    {
+      "from": "code/aether-code.js",
+      "to": "aether/aether-code.js"
+    },
+    {
+      "from": "brand/web/meh-lockup.css",
+      "to": "aether/meh-lockup.css"
+    },
+    {
+      "from": "brand/apps/meh-datascience/meh-datascience-mark-dark.svg",
+      "to": "brand/meh-datascience-mark-dark.svg"
+    },
+    {
+      "from": "brand/apps/meh-datascience/meh-datascience-mark-light.svg",
+      "to": "brand/meh-datascience-mark-light.svg"
+    },
+    {
+      "from": "brand/apps/meh-datascience/meh-datascience-tile.svg",
+      "to": "brand/meh-datascience-tile.svg"
+    },
+    {
+      "from": "brand/apps/meh-datascience/meh-datascience-tile-light.svg",
+      "to": "brand/meh-datascience-tile-light.svg"
+    },
+    {
+      "from": "brand/apps/meh-datascience/meh-datascience-tile-micro.svg",
+      "to": "brand/meh-datascience-tile-micro.svg"
+    },
+    {
+      "from": "brand/apps/meh-datascience/meh-datascience-tile-square.svg",
+      "to": "brand/meh-datascience-tile-square.svg"
+    },
+    {
+      "from": "brand/apps/meh-datascience/meh-datascience-lockup-dark.svg",
+      "to": "brand/meh-datascience-lockup-dark.svg"
+    },
+    {
+      "from": "brand/apps/meh-datascience/meh-datascience-lockup-light.svg",
+      "to": "brand/meh-datascience-lockup-light.svg"
+    },
+    {
+      "from": "brand/apps/meh-datascience/meh-datascience-favicon-16.svg",
+      "to": "brand/meh-datascience-favicon-16.svg"
+    },
+    {
+      "from": "brand/png/apps/meh-datascience/meh-datascience-tile.png",
+      "to": "brand/png/meh-datascience-tile.png"
+    },
+    {
+      "from": "brand/png/apps/meh-datascience/meh-datascience-tile-180.png",
+      "to": "brand/png/meh-datascience-tile-180.png"
+    },
+    {
+      "from": "brand/png/apps/meh-datascience/meh-datascience-tile-192.png",
+      "to": "brand/png/meh-datascience-tile-192.png"
+    },
+    {
+      "from": "brand/png/apps/meh-datascience/meh-datascience-tile-micro.png",
+      "to": "brand/png/meh-datascience-tile-micro.png"
+    },
+    {
+      "from": "brand/png/apps/meh-datascience/meh-datascience-favicon-16.png",
+      "to": "brand/png/meh-datascience-favicon-16.png"
+    },
+    {
+      "from": "brand/png/apps/meh-datascience/meh-datascience-lockup-dark.png",
+      "to": "brand/png/meh-datascience-lockup-dark.png"
+    },
+    {
+      "from": "brand/png/apps/meh-datascience/meh-datascience-lockup-light.png",
+      "to": "brand/png/meh-datascience-lockup-light.png"
+    },
+    {
+      "from": "brand/apps/meh-datascience/favicon.ico",
+      "to": "brand/favicon.ico"
+    }
+  ],
+  "run": [
+    "{python}",
+    "tools/sync_aether.py",
+    "{kit}"
+  ]
+}

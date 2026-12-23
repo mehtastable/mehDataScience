@@ -1,0 +1,119 @@
+# meh.DataScience
+
+A field guide to data science, from raw data to production: data wrangling (pandas, SQL, Polars), exploration, data visualization (including colorblind-friendly color), statistics and causal inference, machine learning, explainable AI (SHAP, LIME, PDP/ICE, counterfactuals, Integrated Gradients), fairness, uncertainty (calibration, conformal prediction), forecasting, deep learning, LLMs and MLOps. Each method covers when to use it, the parameters that matter, trade-offs, common mistakes, a runnable Python example, and links to the official docs.
+
+The **Python playground** (`#playground`) runs real Python in the browser tab (Pyodide, no server). It has built-in sample datasets from scikit-learn and statsmodels, CSV upload, and keeps variables between runs. Most entries also have a **Run in browser** button that turns the example into an editor you can change and run.
+
+The **figure gallery** (`#gallery`) shows every figure and table example; each image was rendered from the code on its page.
+
+The **method chooser** (`#chooser`) asks a few questions about your project and recommends a recipe: how to prepare the data, which models to try in order, how to evaluate, and what to watch out for. It has a step-by-step mode and a full-map (flowchart) mode.
+
+Built on mehtastable Aether 2.0.3 with Atmospheres 0.4.0, the same design as mehtastable.github.io: the header's **Appearance** menu picks one of nine themes, a background (patterns or artwork) and an intensity. Defaults are Midnight, Latent Space and Subtle (`assets/site-config.js`). Set in IBM Plex Mono; the project accent is blue (education / research). Long-form content sits on opaque panels so the background never sits behind body text or code.
+
+Appearance choices are saved under the same `appearance` key as mehtastable.github.io. Browsers keep storage per origin, so a visitor's choice carries between the two sites when this one is served at `mehtastable.github.io/mehDataScience/`.
+
+Live at **https://mehtastable.github.io/mehDataScience/** once published (see below).
+
+## Open it
+
+Double-click `index.html`, or open the published site. No server, install or build step is needed.
+
+With an internet connection, IBM Plex Mono loads from Google Fonts, syntax colors from cdnjs, and the in-browser Python from cdn.jsdelivr.net. Offline, the site falls back to your installed monospace font and uncolored code, and Run in browser is unavailable. Everything else works.
+
+## Publish on GitHub Pages
+
+The site is static (no build step), so GitHub Pages can serve the repo as is. All paths are relative, so it works under `/mehDataScience/`.
+
+1. On GitHub, create a public repository named **mehDataScience** under `mehtastable` (no README, so the first push is clean).
+2. In GitHub Desktop: File → Add local repository → choose this folder → "create a repository" → Publish repository, with the name `mehDataScience`. Or from a terminal in this folder:
+   ```bash
+   git init -b main && git add . && git commit -m "meh.DataScience"
+   git remote add origin https://github.com/mehtastable/mehDataScience.git
+   git push -u origin main
+   ```
+3. Repository → Settings → Pages → Build and deployment → Source: "Deploy from a branch", Branch: `main`, folder `/ (root)` → Save.
+4. After a minute or two, the site is at https://mehtastable.github.io/mehDataScience/. Each later push redeploys it.
+
+`.nojekyll` tells Pages to serve the files as they are. To list it on your personal site, add a card to `mehtastable.github.io/projects/personal/index.html` linking to `/mehDataScience/`.
+
+## Add or edit a method
+
+Content lives in `content/`, one file per area. `content/sections.js` defines the sidebar groups and categories; each other file calls `ENTRIES.push({...})`.
+
+| field      | what it is |
+|------------|------------|
+| `id`       | unique slug, used in the URL (`index.html#your-id`) |
+| `title`    | display name |
+| `category` | must match a category in `content/sections.js` |
+| `tags`     | search keywords |
+| `summary`  | one or two sentences |
+| `when`, `pros`, `cons`, `gotchas` | lists of strings |
+| `params`   | list of `[name, description]` pairs |
+| `code`     | Python inside a JS template literal (backticks). Inside Python strings, write `\\n` to get `\n`. |
+| `docs`     | list of `[label, url]` pairs |
+| `images`   | optional: `[[path, alt text], ...]`. Rendered from the entry's own code by `tools/run_examples.py`, one image per `plt.show()` (or per HTML table the code writes). |
+| `runNote`  | optional: set it when the example needs a download or an API key. The page then shows it wasn't run end to end. |
+
+A new file in `content/` also needs a `<script>` line in `index.html`, before `chooser.js`.
+
+## Edit the method chooser
+
+`chooser.js` holds the decision tree. Question nodes have `q` and `options` (`[label, description, next node id]`). Recipe nodes have `title`, `why`, `prepare`, `model`, `evaluate` and `watch`. A step is either an entry id (shown as a link) or plain text. `always` lists the steps added to every supervised-learning recipe.
+
+## Library versions, the in-browser Python, and checks
+
+Every example's page shows the versions it was tested with, a matching `pip install` line, and the versions it gets in the browser. These come from `content/env.js`, which `tools/build_env.py` generates from each example's imports. It also writes:
+
+- `requirements.txt`: every library the examples import, at the tested versions. For a local environment: `python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`.
+- `requirements-browser.txt` (+ `-nodeps`): the same libraries at Pyodide's versions, for testing browser compatibility on desktop.
+
+**In the browser.** Pyodide (`assets/py/worker.js`, `runner.js`) loads Python from cdn.jsdelivr.net and downloads only the packages each example imports; the browser caches them. Compiled libraries come at the versions Pyodide builds (Pyodide 314.0.8 has scikit-learn 1.8.0, pandas 3.0.2, statsmodels 0.14.6), which can be older than the desktop ones. `assets/py/compat.py` translates the few newer arguments the examples use (for example `LogisticRegression(alpha=...)`) and prints a note when it does. Pure-Python packages missing from Pyodide (seaborn, DiCE, lifelines) are installed from PyPI with micropip. Examples that need PyTorch, Transformers, SHAP, lime, great_tables, MLflow, an API key or a dataset download are marked desktop only (14 of 93).
+
+**Checks.** A GitHub workflow runs these weekly (and on pushes that change content). It's saved as `tools/check-workflow.yml`; move it to `.github/workflows/check.yml` before your first push so GitHub picks it up:
+
+```bash
+python3 tools/run_examples.py                 # every example on requirements.txt; rebuilds gallery figures
+python3 tools/run_examples.py viz-bar shap    # just these entries
+python3 tools/run_examples.py --all           # include download/API-key examples
+python3 tools/check_browser.py                # browser-runnable examples on requirements-browser.txt
+python3 tools/check_links.py                  # every docs and source link
+python3 tools/build_env.py                    # regenerate content/env.js and the requirements files
+```
+
+`run_examples.py` needs `node`, Pillow, and the libraries each example imports; table images also need Playwright (`pip install playwright && playwright install chromium`). To move to a newer Pyodide, update `tools/pyodide-packages.json` from its `pyodide-lock.json`, rerun `build_env.py`, then `check_browser.py`.
+
+Gallery figures follow a few rules (see the "A Clean Plotting Style" entry): a colorblind-checked palette used in a fixed order, one y-axis per chart, titles that state the finding, direct labels in text ink, and a "Simulated data" note on any figure made from simulated data.
+
+## Aether
+
+`aether.json` lists the kit files aether-sync copies (tokens, the shared `meh-lockup.css` header and the app identity in `brand/`) and tells it to run `tools/sync_aether.py` when the kit's version changes. That script copies the tokens, the shared `meh-lockup.css` header, the Atmospheres stylesheet and its 30 WebP backgrounds, and the kit's meh.DataScience app identity (into `brand/`). It also regenerates `aether/atmospheres/catalog.js` (the Appearance menu's lists) and updates the `?v=` cache tags in `index.html`:
+
+```bash
+cd ~/dev/personal_projects
+python3 aether-sync/aether.py sync mehDataScience
+```
+
+Or run the script directly: `python3 tools/sync_aether.py` (kit at `../Aether_Kit`). Run it again after editing `styles.css`, `app.js` or `content/` so browsers fetch the new files.
+
+Don't edit anything in `aether/` by hand. Put project styles in `styles.css`, which reads only `--aether-*` variables. Site settings (default background, intensity, random pool) are in `assets/site-config.js`.
+
+## Files
+
+- `index.html`: page shell
+- `styles.css`: meh.DataScience styles on top of the Aether tokens
+- `app.js`: search, routing, Appearance menu, chooser, playground, version notes, copy buttons
+- `assets/py/`: in-browser Python (`worker.js` runs Pyodide, `runner.js` is the editor and output panel, `compat.py` bridges library versions)
+- `assets/appearance-head.js`, `assets/site-config.js`: apply the saved appearance before first paint; site defaults
+- `chooser.js`: the method chooser's decision tree
+- `content/`: all method entries (`viz.js` = figure gallery, `color.js` = color and accessibility, `xai.js` = explainable AI, `practice.js` = fairness, uncertainty, forecasting baselines, data validation, MLflow), `sources.js` (per-claim sources), `env.js` (generated library versions)
+- `assets/figures/`: gallery images, rendered from the examples
+- `tools/run_examples.py`: runs the examples and rebuilds the figures
+- `tools/sync_aether.py`: syncs `aether/` and `brand/` from Aether_Kit
+- `tools/build_env.py`, `check_browser.py`, `check_links.py`, `pyodide-packages.json`: version notes, requirements files and checks
+- `tools/check-workflow.yml`: weekly checks on GitHub (move to `.github/workflows/check.yml`)
+- `aether/`: synced from Aether_Kit (tokens, header lockup, Atmospheres and backgrounds, catalog)
+- `brand/`: meh.DataScience logo, icons and favicon, from the kit's app identity
+
+## Sources and versions
+
+Each entry has a "Docs & further reading" list and a "Sources" list (`content/sources.js`, 144 claims across all 93 entries) that ties specific claims (defaults, thresholds, version changes, benchmark results) to the page that backs them. Links were checked in December 2026, and `tools/check_links.py` rechecks them weekly. Parameter starting values without a source are rules of thumb.
