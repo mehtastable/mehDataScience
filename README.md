@@ -75,7 +75,7 @@ Every example's page shows the versions it was tested with, a matching `pip inst
 
 **In the browser.** Pyodide (`assets/py/worker.js`, `runner.js`) loads Python from cdn.jsdelivr.net and downloads only the packages each example imports; the browser caches them. Compiled libraries come at the versions Pyodide builds (Pyodide 314.0.8 has scikit-learn 1.8.0, pandas 3.0.2, statsmodels 0.14.6), which can be older than the desktop ones. `assets/py/compat.py` translates the few newer arguments the examples use (for example `LogisticRegression(alpha=...)`) and prints a note when it does. Pure-Python packages missing from Pyodide (seaborn, DiCE, lifelines) are installed from PyPI with micropip. Examples that need PyTorch, Transformers, SHAP, lime, great_tables, MLflow, an API key or a dataset download are marked desktop only (14 of 93).
 
-**Checks.** A GitHub workflow runs these weekly (and on pushes that change content). It's saved as `tools/check-workflow.yml`; move it to `.github/workflows/check.yml` before your first push so GitHub picks it up:
+**Checks.** A GitHub workflow runs these weekly (and on pushes that change content). It's at `.github/workflows/check.yml`:
 
 ```bash
 python3 tools/run_examples.py                 # every example on requirements.txt; rebuilds gallery figures
@@ -102,7 +102,7 @@ Gallery figures follow a few rules (see the "A Clean Plotting Style" entry): a c
 - `assets/figures/`: gallery images, rendered from the examples
 - `tools/run_examples.py`: runs the examples and rebuilds the figures
 - `tools/build_env.py`, `check_browser.py`, `check_links.py`, `pyodide-packages.json`: version notes, requirements files and checks
-- `tools/check-workflow.yml`: weekly checks on GitHub (move to `.github/workflows/check.yml`)
+- `.github/workflows/check.yml`: weekly checks on GitHub
 - `aether/`: shared styles and backgrounds; don't edit
 - `brand/`: meh.DataScience logo, icons and favicon
 

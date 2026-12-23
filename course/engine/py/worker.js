@@ -65,7 +65,7 @@ async function run({ id, code, load = [], micropip = [], deps = true, keep = fal
   const pip = micropip.filter((p) => !installed.has(p));
   if (pip.length) {
     post("status", { text: `Installing ${pip.join(", ")} from PyPI…` });
-    await pyodide.loadPackage("micropip");
+    await pyodide.loadPackage("micropip", { messageCallback: () => {} });
     const mp = pyodide.pyimport("micropip");
     await mp.install.callKwargs(pip, { deps });
     pip.forEach((p) => installed.add(p));
