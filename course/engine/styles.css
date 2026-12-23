@@ -421,11 +421,8 @@ ol.steps li { margin: 7px 0; } ol.steps li::marker { color: var(--sec); font-wei
 .stdin summary { color: var(--aether-muted) !important; font-size: 12px !important; font-weight: 400 !important; }
 .stdin textarea { width: 100%; margin: 4px 0 6px; padding: 8px 10px; font: 12.5px/1.5 var(--aether-font-family); color: var(--aether-text); background: var(--code-bg); border: 1px solid var(--aether-control-border); border-radius: var(--aether-radius-control); }
 .runner-out .note { white-space: pre-wrap; }
-.mark { display: inline-flex; align-items: center; gap: 10px; min-height: 40px; margin-top: 8px; font-size: 14px; cursor: pointer; }
-.mark input { width: 18px; height: 18px; accent-color: var(--sec); }
 .workflow.lessons { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
 .workflow.lessons li a { border-left-width: 1px; border-radius: var(--aether-radius-card) !important; }
-.workflow.lessons li.done a { opacity: .72; } .workflow.lessons li.done i { color: var(--aether-success); }
 
 /* Course list */
 .hero.hero-hub { padding: 44px 48px 30px; border-bottom: 0; margin-bottom: 0; overflow: visible; }

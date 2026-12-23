@@ -9,6 +9,8 @@ window.MT = (function () {
     get(k) { try { return localStorage.getItem(k); } catch { return null; } },
     set(k, v) { try { localStorage.setItem(k, v); } catch {} },
   };
+  // Lesson checkmarks were removed; clear any left over in this browser.
+  try { Object.keys(localStorage).filter(k => k.startsWith("mehtut-done-")).forEach(k => localStorage.removeItem(k)); } catch {}
   const LANG = {
     python: { name: "Python", hl: "python", ext: "py" }, c: { name: "C", hl: "c", ext: "c" },
     cpp: { name: "C++", hl: "cpp", ext: "cpp" }, java: { name: "Java", hl: "java", ext: "java" },
