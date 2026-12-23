@@ -27,7 +27,7 @@ const SOURCES = {
   "viz-model-eval": [["RocCurveDisplay / PrecisionRecallDisplay take curve_kwargs (added in scikit-learn 1.7)", "scikit-learn: RocCurveDisplay", "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.RocCurveDisplay.html"]],
   "colorblind-palettes": [
     ["Okabe–Ito hex values", "Siegal Lab (NYU): color palette", "https://siegal.bio.nyu.edu/color-palette/"],
-    ["Paul Tol's bright, vibrant and muted schemes (technical note SRON/EPS/TN/09-002)", "Tol: Colour schemes (PDF)", "https://personal.sron.nl/~pault/data/colourschemes.pdf"],
+    ["Paul Tol's bright, vibrant and muted schemes (technical note SRON/EPS/TN/09-002)", "Tol: Colour schemes (PDF)", "https://sronpersonalpages.nl/~pault/data/colourschemes.pdf"],
     ["matplotlib ships a 'tableau-colorblind10' style", "matplotlib: customizing with style sheets", "https://matplotlib.org/stable/users/explain/customizing.html"],
     ["seaborn has a built-in 'colorblind' palette", "seaborn: choosing color palettes", "https://seaborn.pydata.org/tutorial/color_palettes.html"],
     ["CVD simulation uses the Machado et al. (2009) model", "Machado, Oliveira & Fernandes (2009)", "https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html"],
@@ -160,7 +160,7 @@ const SOURCES = {
   ],
   "distributions": [["scipy's exponential uses scale = 1/λ", "SciPy: scipy.stats.expon", "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.expon.html"]],
   "bayesian-ab": [["Bayesian testing isn't immune to peeking: in simulation, peeking with an expected-loss rule raised wrong switches from 2.5% to 11.8%", "Robinson (2015), Variance Explained", "https://www.r-bloggers.com/2015/08/is-bayesian-ab-testing-immune-to-peeking-not-exactly/"]],
-  "causal-basics": [["Confounders must be controlled; conditioning on a collider opens spurious correlations", "Cunningham: Causal Inference: The Mixtape, ch. 3", "https://mixtape.scunning.com/03-directed_acyclical_graphs"]],
+  "causal-basics": [["Confounders must be controlled; conditioning on a collider opens spurious correlations", "Cunningham: Causal Inference: The Mixtape, ch. 4 (Directed Acyclic Graphs)", "https://mixtape.scunning.com/04-directed_acyclical_graphs"]],
   "linear-regression": [
     ["Correlated features make OLS coefficients highly sensitive to small changes in the data", "scikit-learn: ordinary least squares", "https://scikit-learn.org/stable/modules/linear_model.html#ordinary-least-squares"],
     ["statsmodels OLS reports standard errors, p-values and confidence intervals", "statsmodels: linear regression", "https://www.statsmodels.org/stable/regression.html"],

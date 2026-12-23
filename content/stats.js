@@ -313,7 +313,7 @@ def smd(x, t, w):     # standardized mean difference
     return (m1 - m0) / np.sqrt((x[t == 1].var() + x[t == 0].var()) / 2)
 for name, col in [("age", age[keep]), ("income", income[keep])]:
     print(f"{name}: SMD before={smd(col, t, np.ones_like(w)):.2f} after={smd(col, t, w):.2f}")`,
-  docs: [["The Mixtape: Matching and subclassification", "https://mixtape.scunning.com/05-matching_and_subclassification"],
+  docs: [["The Mixtape: Unconfoundedness (subclassification, matching, propensity scores)", "https://mixtape.scunning.com/05-causal_cross_sectional_designs"],
          ["EconML", "https://www.pywhy.org/EconML/"]],
 },
 );

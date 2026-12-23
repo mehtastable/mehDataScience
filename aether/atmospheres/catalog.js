@@ -1,6 +1,6 @@
 // Generated file. Do not edit by hand.
 window.AETHER_CATALOG = {
-  "kitVersion": "2.3.0",
+  "kitVersion": "2.4.0",
   "atmospheresVersion": "0.4.0",
   "themes": [
     {

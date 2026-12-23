@@ -180,7 +180,7 @@ fig.tight_layout(h_pad=2.2)
 plt.show()`,
   docs: [["MedlinePlus Genetics: Color vision deficiency (prevalence)", "https://medlineplus.gov/genetics/condition/color-vision-deficiency/"],
          ["Okabe–Ito palette with hex values (Siegal Lab, NYU)", "https://siegal.bio.nyu.edu/color-palette/"],
-         ["Paul Tol: Colour schemes", "https://personal.sron.nl/~pault/"],
+         ["Paul Tol: Colour schemes", "https://sronpersonalpages.nl/~pault/"],
          ["Machado et al. (2009): physiologically-based CVD simulation", "https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html"]],
 },
 {

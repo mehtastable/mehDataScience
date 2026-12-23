@@ -14,7 +14,7 @@ It has the same look as mehtastable.github.io: the header's **Appearance** menu 
 
 Appearance choices are saved under the same `appearance` key as mehtastable.github.io. Browsers keep storage per origin, so a visitor's choice carries between the two sites when this one is served at `mehtastable.github.io/mehDataScience/`.
 
-Live at **https://mehtastable.github.io/mehDataScience/** once published (see below).
+Live at https://mehtastable.github.io/mehDataScience/
 
 ## Open it
 
