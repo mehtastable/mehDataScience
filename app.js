@@ -98,6 +98,7 @@
     const q = search.value.trim();
     const current = location.hash.replace(/^#\/?/, "");
     let html = q ? "" : `
+      <a class="nav-link nav-feature" href="course/index.html">Beginner course →</a>
       <a class="nav-link nav-feature${current === "chooser" ? " active" : ""}" href="#chooser">Method chooser →</a>
       <a class="nav-link nav-feature${current === "gallery" ? " active" : ""}" href="#gallery">Figure gallery →</a>
       <a class="nav-link nav-feature${current === "playground" ? " active" : ""}" href="#playground">Python playground →</a>
@@ -450,6 +451,7 @@ df.head()`;
         </div>
         <div class="hero-actions">
           <a class="btn primary" href="#chooser">Find the right method</a>
+          <a class="btn ghost" href="course/index.html">New here? Take the course</a>
           <a class="btn ghost" href="#playground">Try Python in the browser</a>
           <a class="btn ghost" href="#gallery">Figure gallery</a>
           <a class="btn ghost" href="#browse">Browse everything</a>

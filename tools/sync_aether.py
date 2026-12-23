@@ -98,12 +98,13 @@ catalog = {
 h = hashlib.sha1()
 for f in [*sorted(ROOT.glob("*.css")), *sorted(ROOT.glob("*.js")), *sorted((ROOT / "assets").glob("*.js")),
           *sorted(p for p in (ROOT / "assets" / "py").glob("*") if p.is_file() and p.suffix in (".js", ".py")), *sorted((ROOT / "content").glob("*.js")),
+          *sorted((ROOT / "course").rglob("*.js")), *sorted((ROOT / "course").rglob("*.css")),
           atm_out / "catalog.js", atm_out / "aether-atmospheres.css", out / "aether.css", out / "aether-code.css", out / "aether-code.js", out / "meh-lockup.css"]:
     h.update(f.read_bytes())
 tag = f"{kit_version}-{cat.get('version')}-{h.hexdigest()[:7]}"
-page = ROOT / "index.html"
-html = page.read_text(encoding="utf-8")
-page.write_text(re.sub(r"(\.(?:css|js))\?v=[\w.\-]+", rf"\1?v={tag}", html), encoding="utf-8")
+for page in (ROOT / "index.html", ROOT / "course" / "index.html"):
+    html = page.read_text(encoding="utf-8")
+    page.write_text(re.sub(r"(\.(?:css|js))\?v=[\w.\-]+", rf"\1?v={tag}", html), encoding="utf-8")
 
 print(f"Synced Aether {kit_version} / Atmospheres {cat.get('version')} from {KIT}")
 print(f"  {len(themes)} themes, {len(patterns)} patterns, {len(artwork)} artworks, {len(src_webps)} WebP files")

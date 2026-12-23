@@ -8,7 +8,9 @@ The **figure gallery** (`#gallery`) shows every figure and table example; each i
 
 The **method chooser** (`#chooser`) asks a few questions about your project and recommends a recipe: how to prepare the data, which models to try in order, how to evaluate, and what to watch out for. It has a step-by-step mode and a full-map (flowchart) mode.
 
-Built on mehtastable Aether 2.0.3 with Atmospheres 0.4.0, the same design as mehtastable.github.io: the header's **Appearance** menu picks one of nine themes, a background (patterns or artwork) and an intensity. Defaults are Midnight, Latent Space and Subtle (`assets/site-config.js`). Set in IBM Plex Mono; the project accent is blue (education / research). Long-form content sits on opaque panels so the background never sits behind body text or code.
+The **beginner course** (`course/`) is eight short lessons with exercises and solutions, for people who are new to data science. It links to the method pages for more.
+
+Built on mehtastable Aether 2 with Atmospheres, the same design as mehtastable.github.io: the header's **Appearance** menu picks one of nine themes, a background (patterns or artwork) and an intensity. Defaults are Midnight, Latent Space and Subtle (`assets/site-config.js`). Set in IBM Plex Mono; the project accent is blue (education / research). Long-form content sits on opaque panels so the background never sits behind body text or code.
 
 Appearance choices are saved under the same `appearance` key as mehtastable.github.io. Browsers keep storage per origin, so a visitor's choice carries between the two sites when this one is served at `mehtastable.github.io/mehDataScience/`.
 
@@ -24,15 +26,7 @@ With an internet connection, IBM Plex Mono loads from Google Fonts, syntax color
 
 The site is static (no build step), so GitHub Pages can serve the repo as is. All paths are relative, so it works under `/mehDataScience/`.
 
-1. On GitHub, create a public repository named **mehDataScience** under `mehtastable` (no README, so the first push is clean).
-2. In GitHub Desktop: File → Add local repository → choose this folder → "create a repository" → Publish repository, with the name `mehDataScience`. Or from a terminal in this folder:
-   ```bash
-   git init -b main && git add . && git commit -m "meh.DataScience"
-   git remote add origin https://github.com/mehtastable/mehDataScience.git
-   git push -u origin main
-   ```
-3. Repository → Settings → Pages → Build and deployment → Source: "Deploy from a branch", Branch: `main`, folder `/ (root)` → Save.
-4. After a minute or two, the site is at https://mehtastable.github.io/mehDataScience/. Each later push redeploys it.
+Push the repository, then go to Settings → Pages → Build and deployment → Source: "Deploy from a branch", Branch: `main`, folder `/ (root)` → Save. After a minute or two, the site is at https://mehtastable.github.io/mehDataScience/. Each later push redeploys it.
 
 `.nojekyll` tells Pages to serve the files as they are. To list it on your personal site, add a card to `mehtastable.github.io/projects/personal/index.html` linking to `/mehDataScience/`.
 
@@ -55,6 +49,18 @@ Content lives in `content/`, one file per area. `content/sections.js` defines th
 | `runNote`  | optional: set it when the example needs a download or an API key. The page then shows it wasn't run end to end. |
 
 A new file in `content/` also needs a `<script>` line in `index.html`, before `chooser.js`.
+
+## Edit the course
+
+Lessons are in `course/lessons.js`; `course/guide.js` has the title, intro and header links. Each lesson has an `id`, a `lesson` number, `steps`, `syn` rows, an example (`code`), an exercise (`task`, `solution`), `gotchas`, `docs`, and `ref`: links to method pages here, as `[method id, title]`. Set `figure` to a description when the example draws a chart. Then run:
+
+```bash
+python3 tools/course.py            # run every lesson, save the output and charts
+python3 tools/course.py --check    # fail if any output changed
+python3 tools/course.py --engine   # get the current course page code from ../mehTutorials/shared
+```
+
+`course/engine/` is copied from meh.Tutorials. Change it there, not here.
 
 ## Edit the method chooser
 
