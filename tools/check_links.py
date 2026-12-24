@@ -3,14 +3,16 @@
 
     python3 tools/check_links.py
 
-Broken links (404, 410, DNS errors) fail the check. Sites that block automated requests (401, 403, 429) or time out
-are reported as warnings, since they usually work in a browser. So are 404s from sites in BOT_404, which answer
+Broken links (404, 410, DNS errors) fail the check. Anything that fails is tried once more after a short wait. Sites that
+block automated requests (401, 403, 429), or are down for the moment (timeouts, dropped connections, 5xx errors), are
+reported as warnings, since they usually work in a browser or later on. So are 404s from sites in BOT_404, which answer
 automated requests with "not found" although the page works in a browser. Standard library only.
 """
 import concurrent.futures as cf
 import pathlib
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -46,19 +48,29 @@ def check(url):
         except Exception as e:  # DNS failure, timeout, TLS
             if method == "HEAD":
                 continue
-            return url, None, type(e).__name__
+            cause = getattr(e, "reason", e)  # urllib wraps errors made while connecting in URLError
+            if isinstance(cause, TimeoutError):
+                return url, None, "timeout"
+            return url, None, type(cause if isinstance(cause, Exception) else e).__name__
     return url, None, "no response"
+
+
+def temporary(status, err):
+    return err in ("timeout", "ConnectionResetError", "RemoteDisconnected") or bool(status and status >= 500)
 
 
 def main():
     todo = urls()
     broken, warn = [], []
     with cf.ThreadPoolExecutor(8) as ex:
-        for url, status, err in ex.map(check, todo):
+        failed = [r for r in ex.map(check, todo) if not (r[1] and r[1] < 400)]
+        if failed:
+            time.sleep(10)
+        for url, status, err in ex.map(check, [r[0] for r in failed]):
             if status and status < 400:
                 continue
             bot = status == 404 and urllib.parse.urlsplit(url).hostname in BOT_404
-            (warn if bot or status in (401, 403, 429) or err in ("TimeoutError", "timeout") else broken).append((url, status or err))
+            (warn if bot or status in (401, 403, 429) or temporary(status, err) else broken).append((url, status or err))
     for url, s in warn:
         print(f"warn  {s}  {url}")
     for url, s in broken:
