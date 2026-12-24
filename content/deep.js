@@ -318,7 +318,7 @@ print("\nlearning rate at step", {t: float(f"{rates[t]:.1e}") for t in (0, 50, 1
     "All of them do three jobs: hold arrays, compute gradients (scikit-learn hides this) and run on faster hardware. They differ in how much they do for you and how much they let you change.",
     "A reasonable order to learn them: scikit-learn for the workflow, Keras for a first network, PyTorch when you need to change what happens inside.",
   ],
-  run: [["PyTorch: Quickstart", "https://docs.pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html"], ["TensorFlow: TensorFlow 2 quickstart for beginners", "https://colab.research.google.com/github/tensorflow/docs/blob/master/site/en/tutorials/quickstart/beginner.ipynb"], ["Keras: Introduction to Keras for engineers", "https://keras.io/guides/intro_to_keras_for_engineers/"], ["scikit-learn: Compare Stochastic learning strategies for MLPClassifier", "https://scikit-learn.org/stable/auto_examples/neural_networks/plot_mlp_training_curves.html"]],
+  run: [["PyTorch: Quickstart", "https://docs.pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html"], ["TensorFlow: TensorFlow 2 quickstart for beginners", "https://colab.research.google.com/github/tensorflow/docs/blob/master/site/en/tutorials/quickstart/beginner.ipynb"], ["Keras: Introduction to Keras for engineers", "https://keras.io/getting_started/intro_to_keras_for_engineers/"], ["scikit-learn: Compare Stochastic learning strategies for MLPClassifier", "https://scikit-learn.org/stable/auto_examples/neural_networks/plot_mlp_training_curves.html"]],
   code: R`# One problem, three libraries: classify 8x8 handwritten digits
 import keras
 import torch

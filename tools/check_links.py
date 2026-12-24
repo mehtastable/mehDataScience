@@ -17,7 +17,8 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FILES = sorted((ROOT / "content").glob("*.js")) + [ROOT / "course" / "lessons.js"] + [ROOT / "README.md"]
-SKIP = re.compile(r"127\.0\.0\.1|localhost|example\.com|cdn\.jsdelivr\.net/pyodide/v[\d.]+/full/$")
+# Local addresses, and made-up ones in examples (.test and example.com are reserved for that)
+SKIP = re.compile(r"127\.0\.0\.1|localhost|example\.com|https?://[^/]+\.test(?:/|$)|cdn\.jsdelivr\.net/pyodide/v[\d.]+/full/$")
 BOT_404 = {"www.kaggle.com"}  # checked by hand in a browser: the pages exist
 UA = "Mozilla/5.0 (meh.DataScience link check; +https://mehtastable.github.io/mehDataScience/)"
 
