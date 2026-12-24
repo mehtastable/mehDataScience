@@ -6,8 +6,8 @@ window.SITE_CONFIG = {
   // Background for visitors who haven't picked one:
   //   "random", "recommended" (the kit's pairing for the theme), or a background id
   defaultBackground: "latent-space",
-  // Intensity for visitors who haven't picked one. "subtle" keeps long reading pages calm.
-  defaultIntensity: "subtle",
+  // Intensity for visitors who haven't picked one: "subtle" (25%), "balanced" (50%), "immersive" (75%) or "full" (100%).
+  defaultIntensity: "full",
 
   // What "random" picks from: "artwork", "all", or a list of ids
   randomPool: ["latent-space", "neural-topology", "tensor-field", "spectral-analysis", "phase-space", "matter-density"],

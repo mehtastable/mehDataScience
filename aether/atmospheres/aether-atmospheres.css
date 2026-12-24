@@ -1,4 +1,4 @@
-/* Aether Atmospheres 0.4.0 — optional theme + background extension.
+/* Aether Atmospheres 0.4.2 — optional theme + background extension.
    Load after Aether's original stylesheet when using it alongside Aether. */
 [data-atmosphere-theme="midnight"] {
   color-scheme: dark;
@@ -304,7 +304,7 @@
   position: relative; isolation: isolate;
   background: var(--aether-background, #00022E);
   color: var(--aether-text, #FFF8E7);
-  --atmosphere-opacity: .38;
+  --atmosphere-opacity: .50;
   --atmosphere-max-opacity: 1;
   --atmosphere-ink: var(--aether-ambient-accent, #00FFFF);
   --atmosphere-faint: color-mix(in srgb, var(--atmosphere-ink) 19%, transparent);
@@ -316,9 +316,9 @@
   opacity: min(var(--atmosphere-opacity), var(--atmosphere-max-opacity));
   background-repeat: no-repeat; background-position: center;
 }
-.aether-atmosphere[data-atmosphere-intensity="subtle"] { --atmosphere-opacity: .16; }
-.aether-atmosphere[data-atmosphere-intensity="balanced"] { --atmosphere-opacity: .38; }
-.aether-atmosphere[data-atmosphere-intensity="immersive"] { --atmosphere-opacity: .72; }
+.aether-atmosphere[data-atmosphere-intensity="subtle"] { --atmosphere-opacity: .25; }
+.aether-atmosphere[data-atmosphere-intensity="balanced"] { --atmosphere-opacity: .50; }
+.aether-atmosphere[data-atmosphere-intensity="immersive"] { --atmosphere-opacity: .75; }
 .aether-atmosphere[data-atmosphere-intensity="full"] { --atmosphere-opacity: 1; }
 .aether-atmosphere[data-atmosphere-background="solid"]::before { background: none; }
 .aether-atmosphere[data-atmosphere-background="deep-space"]::before {

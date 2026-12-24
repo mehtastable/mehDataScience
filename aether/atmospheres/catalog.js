@@ -1,7 +1,7 @@
 // Generated file. Do not edit by hand.
 window.AETHER_CATALOG = {
-  "kitVersion": "2.4.0",
-  "atmospheresVersion": "0.4.0",
+  "kitVersion": "2.4.2",
+  "atmospheresVersion": "0.4.2",
   "themes": [
     {
       "id": "midnight",
@@ -192,15 +192,19 @@ window.AETHER_CATALOG = {
   "intensities": [
     {
       "id": "subtle",
-      "label": "Subtle"
+      "label": "Subtle (25%)"
     },
     {
       "id": "balanced",
-      "label": "Balanced"
+      "label": "Balanced (50%)"
     },
     {
       "id": "immersive",
-      "label": "Immersive"
+      "label": "Immersive (75%)"
+    },
+    {
+      "id": "full",
+      "label": "Full (100%)"
     }
   ],
   "defaults": {
