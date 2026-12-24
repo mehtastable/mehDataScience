@@ -1393,9 +1393,10 @@ window.ENV_INFO = {
   "pytorch-mlp": {
    "desktop": {
     "torch": "2.16.0",
-    "scikit-learn": "1.10.0"
+    "scikit-learn": "1.10.0",
+    "keras": "3.16.0"
    },
-   "pip": "pip install torch==2.16.0 scikit-learn==1.10.0",
+   "pip": "pip install torch==2.16.0 scikit-learn==1.10.0 keras==3.16.0",
    "browser": {
     "runs": false,
     "reason": "PyTorch isn't available in Pyodide"
@@ -1681,9 +1682,10 @@ window.ENV_INFO = {
   "cnn": {
    "desktop": {
     "torch": "2.16.0",
-    "scikit-learn": "1.10.0"
+    "scikit-learn": "1.10.0",
+    "keras": "3.16.0"
    },
-   "pip": "pip install torch==2.16.0 scikit-learn==1.10.0",
+   "pip": "pip install torch==2.16.0 scikit-learn==1.10.0 keras==3.16.0",
    "browser": {
     "runs": false,
     "reason": "PyTorch isn't available in Pyodide"
@@ -1692,9 +1694,10 @@ window.ENV_INFO = {
   "lstm": {
    "desktop": {
     "numpy": "2.5.3",
-    "torch": "2.16.0"
+    "torch": "2.16.0",
+    "keras": "3.16.0"
    },
-   "pip": "pip install numpy==2.5.3 torch==2.16.0",
+   "pip": "pip install numpy==2.5.3 torch==2.16.0 keras==3.16.0",
    "browser": {
     "runs": false,
     "reason": "PyTorch isn't available in Pyodide"
@@ -1920,6 +1923,954 @@ window.ENV_INFO = {
    "browser": {
     "runs": false,
     "reason": "MLflow isn't available in Pyodide (it needs a database and a local server)"
+   }
+  },
+  "bayes-theorem": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+   },
+   "pip": "pip install numpy==2.5.3 scipy==1.18.1",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scipy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scipy": "1.18.0"
+    },
+    "notes": []
+   }
+  },
+  "association-measures": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 pandas==3.1.2 scipy==1.18.1 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "pandas",
+     "scikit-learn",
+     "scipy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "pandas": "3.0.2",
+     "scipy": "1.18.0",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "power-analysis": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+   },
+   "pip": "pip install numpy==2.5.3 scipy==1.18.1 statsmodels==0.15.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scipy",
+     "statsmodels"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scipy": "1.18.0",
+     "statsmodels": "0.14.6"
+    },
+    "notes": []
+   }
+  },
+  "sampling-bias": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "pandas": "3.1.2"
+   },
+   "pip": "pip install numpy==2.5.3 pandas==3.1.2",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "pandas"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "pandas": "3.0.2"
+    },
+    "notes": []
+   }
+  },
+  "randomness": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "ablation": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 pandas==3.1.2 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "pandas",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "pandas": "3.0.2",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "model-comparison": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scipy==1.18.1 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn",
+     "scipy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scipy": "1.18.0",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "bias-variance": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "metric-guide": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "gaussian-process": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "lda-qda": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "stacking-voting": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "som": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "topic-models": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "white-black-box": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "q-learning": {
+   "desktop": {
+    "numpy": "2.5.3"
+   },
+   "pip": "pip install numpy==2.5.3",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6"
+    },
+    "notes": []
+   }
+  },
+  "monte-carlo": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+   },
+   "pip": "pip install numpy==2.5.3 scipy==1.18.1",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scipy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scipy": "1.18.0"
+    },
+    "notes": []
+   }
+  },
+  "markov-chains": {
+   "desktop": {
+    "numpy": "2.5.3"
+   },
+   "pip": "pip install numpy==2.5.3",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6"
+    },
+    "notes": []
+   }
+  },
+  "mcmc": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+   },
+   "pip": "pip install numpy==2.5.3 scipy==1.18.1",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scipy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scipy": "1.18.0"
+    },
+    "notes": []
+   }
+  },
+  "hidden-markov": {
+   "desktop": {
+    "numpy": "2.5.3"
+   },
+   "pip": "pip install numpy==2.5.3",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6"
+    },
+    "notes": []
+   }
+  },
+  "kalman-filter": {
+   "desktop": {
+    "numpy": "2.5.3"
+   },
+   "pip": "pip install numpy==2.5.3",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6"
+    },
+    "notes": []
+   }
+  },
+  "queue-simulation": {
+   "desktop": {
+    "numpy": "2.5.3"
+   },
+   "pip": "pip install numpy==2.5.3",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6"
+    },
+    "notes": []
+   }
+  },
+  "simulated-annealing": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+   },
+   "pip": "pip install numpy==2.5.3 scipy==1.18.1",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scipy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scipy": "1.18.0"
+    },
+    "notes": []
+   }
+  },
+  "genetic-algorithm": {
+   "desktop": {
+    "numpy": "2.5.3"
+   },
+   "pip": "pip install numpy==2.5.3",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6"
+    },
+    "notes": []
+   }
+  },
+  "linear-programming": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+   },
+   "pip": "pip install numpy==2.5.3 scipy==1.18.1",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scipy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scipy": "1.18.0"
+    },
+    "notes": []
+   }
+  },
+  "association-rules": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "pandas": "3.1.2"
+   },
+   "pip": "pip install numpy==2.5.3 pandas==3.1.2",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "pandas"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "pandas": "3.0.2"
+    },
+    "notes": []
+   }
+  },
+  "tensors": {
+   "desktop": {
+    "numpy": "2.5.3"
+   },
+   "pip": "pip install numpy==2.5.3",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6"
+    },
+    "notes": []
+   }
+  },
+  "gradient-descent": {
+   "desktop": {
+    "numpy": "2.5.3"
+   },
+   "pip": "pip install numpy==2.5.3",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6"
+    },
+    "notes": []
+   }
+  },
+  "backprop": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "activations-losses": {
+   "desktop": {
+    "numpy": "2.5.3"
+   },
+   "pip": "pip install numpy==2.5.3",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6"
+    },
+    "notes": []
+   }
+  },
+  "optimizers": {
+   "desktop": {
+    "torch": "2.16.0"
+   },
+   "pip": "pip install torch==2.16.0",
+   "browser": {
+    "runs": false,
+    "reason": "torch isn't available in Pyodide 314.0.8"
+   }
+  },
+  "ml-frameworks": {
+   "desktop": {
+    "keras": "3.16.0",
+    "torch": "2.16.0",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install keras==3.16.0 torch==2.16.0 scikit-learn==1.10.0",
+   "browser": {
+    "runs": false,
+    "reason": "keras isn't available in Pyodide 314.0.8"
+   }
+  },
+  "sklearn-api": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "pytorch-workflow": {
+   "desktop": {
+    "torch": "2.16.0",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install torch==2.16.0 scikit-learn==1.10.0",
+   "browser": {
+    "runs": false,
+    "reason": "torch isn't available in Pyodide 314.0.8"
+   }
+  },
+  "keras-workflow": {
+   "desktop": {
+    "keras": "3.16.0",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install keras==3.16.0 numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": false,
+    "reason": "keras isn't available in Pyodide 314.0.8"
+   }
+  },
+  "tensorflow-core": {
+   "desktop": {
+    "tensorflow": "2.22.1"
+   },
+   "pip": "pip install tensorflow==2.22.1",
+   "browser": {
+    "runs": false,
+    "reason": "tensorflow isn't available in Pyodide 314.0.8"
+   }
+  },
+  "training-debugging": {
+   "desktop": {
+    "torch": "2.16.0",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install torch==2.16.0 scikit-learn==1.10.0",
+   "browser": {
+    "runs": false,
+    "reason": "torch isn't available in Pyodide 314.0.8"
+   }
+  },
+  "regularization-dl": {
+   "desktop": {
+    "torch": "2.16.0",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install torch==2.16.0 scikit-learn==1.10.0",
+   "browser": {
+    "runs": false,
+    "reason": "torch isn't available in Pyodide 314.0.8"
+   }
+  },
+  "transfer-learning": {
+   "desktop": {
+    "torch": "2.16.0",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install torch==2.16.0 scikit-learn==1.10.0",
+   "browser": {
+    "runs": false,
+    "reason": "torch isn't available in Pyodide 314.0.8"
+   }
+  },
+  "autoencoder": {
+   "desktop": {
+    "torch": "2.16.0",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install torch==2.16.0 scikit-learn==1.10.0",
+   "browser": {
+    "runs": false,
+    "reason": "torch isn't available in Pyodide 314.0.8"
+   }
+  },
+  "tokenization": {
+   "desktop": {},
+   "pip": "",
+   "browser": {
+    "runs": true,
+    "load": [],
+    "micropip": [],
+    "deps": true,
+    "versions": {},
+    "notes": []
+   }
+  },
+  "attention": {
+   "desktop": {
+    "numpy": "2.5.3"
+   },
+   "pip": "pip install numpy==2.5.3",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6"
+    },
+    "notes": []
+   }
+  },
+  "tiny-gpt": {
+   "desktop": {
+    "torch": "2.16.0"
+   },
+   "pip": "pip install torch==2.16.0",
+   "browser": {
+    "runs": false,
+    "reason": "torch isn't available in Pyodide 314.0.8"
+   }
+  },
+  "adapt-llm": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "tool-use": {
+   "desktop": {
+    "anthropic": "2.23.0"
+   },
+   "pip": "pip install anthropic==2.23.0",
+   "browser": {
+    "runs": false,
+    "reason": "anthropic isn't available in Pyodide 314.0.8"
+   }
+  },
+  "local-llms": {
+   "desktop": {},
+   "pip": "",
+   "browser": {
+    "runs": true,
+    "load": [],
+    "micropip": [],
+    "deps": true,
+    "versions": {},
+    "notes": []
+   }
+  },
+  "lora": {
+   "desktop": {
+    "torch": "2.16.0",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install torch==2.16.0 scikit-learn==1.10.0",
+   "browser": {
+    "runs": false,
+    "reason": "torch isn't available in Pyodide 314.0.8"
+   }
+  },
+  "quantization": {
+   "desktop": {
+    "torch": "2.16.0",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install torch==2.16.0 scikit-learn==1.10.0",
+   "browser": {
+    "runs": false,
+    "reason": "torch isn't available in Pyodide 314.0.8"
+   }
+  },
+  "llm-evals": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scipy==1.18.1 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn",
+     "scipy"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scipy": "1.18.0",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "llm-cost": {
+   "desktop": {},
+   "pip": "",
+   "browser": {
+    "runs": true,
+    "load": [],
+    "micropip": [],
+    "deps": true,
+    "versions": {},
+    "notes": []
+   }
+  },
+  "llm-security": {
+   "desktop": {},
+   "pip": "",
+   "browser": {
+    "runs": true,
+    "load": [],
+    "micropip": [],
+    "deps": true,
+    "versions": {},
+    "notes": []
+   }
+  },
+  "project-tabular": {
+   "desktop": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install joblib==1.6.0 numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "joblib",
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "joblib": "1.5.3",
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
+   }
+  },
+  "project-image": {
+   "desktop": {
+    "keras": "3.16.0",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install keras==3.16.0 numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": false,
+    "reason": "keras isn't available in Pyodide 314.0.8"
+   }
+  },
+  "project-rag": {
+   "desktop": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.10.0"
+   },
+   "pip": "pip install numpy==2.5.3 scikit-learn==1.10.0",
+   "browser": {
+    "runs": true,
+    "load": [
+     "numpy",
+     "scikit-learn"
+    ],
+    "micropip": [],
+    "deps": true,
+    "versions": {
+     "numpy": "2.4.6",
+     "scikit-learn": "1.8.0"
+    },
+    "notes": []
    }
   }
  }

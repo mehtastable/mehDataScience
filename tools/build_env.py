@@ -147,6 +147,8 @@ def main():
     }
     for e in entries:
         mods = imports(e["code"])
+        for _, code in e["alt"]:                       # versions in other libraries (the "alt" field)
+            mods += [m for m in imports(code) if m not in mods]
         dv = desktop_versions(mods)
         pins = " ".join(f"{n}=={v}" for n, v in dv.items() if v)
         info["entries"][e["id"]] = {"desktop": dv, "pip": f"pip install {pins}" if pins else "",

@@ -1,6 +1,8 @@
 # meh.DataScience
 
-A field guide to data science, from raw data to production: data wrangling (pandas, SQL, Polars), exploration, data visualization (including colorblind-friendly color), statistics and causal inference, machine learning, explainable AI (SHAP, LIME, PDP/ICE, counterfactuals, Integrated Gradients), fairness, uncertainty (calibration, conformal prediction), forecasting, deep learning, LLMs and MLOps. Each method covers when to use it, the parameters that matter, trade-offs, common mistakes, a runnable Python example, and links to the official docs.
+A field guide to data science, from raw data to production: data wrangling (pandas, SQL, Polars), exploration, data visualization (including colorblind-friendly color), statistics and causal inference, machine learning, explainable AI (SHAP, LIME, PDP/ICE, counterfactuals, Integrated Gradients), fairness, uncertainty (calibration, conformal prediction), forecasting, deep learning, LLMs and MLOps. Each method covers when to use it, how it works (with flow diagrams, comparison tables and plots), the math in a collapsed section with a worked example, the parameters that matter, trade-offs, common mistakes, a Python example with its output, links to places that run it (Colab, JupyterLite, Binder), and the official docs.
+
+It also covers neural network basics, the main frameworks (scikit-learn, PyTorch, Keras, TensorFlow), transformers from tokens to a tiny GPT, working with LLMs (RAG, tools, fine-tuning, quantization, evaluation, cost, security), experiments (randomness, ablation, comparing models), simulation and optimization (Monte Carlo, Markov models, MCMC, Kalman filters, queues, annealing, linear programming) and three complete projects.
 
 The **Python playground** (`#playground`) runs real Python in the browser tab (Pyodide, no server). It has built-in sample datasets from scikit-learn and statsmodels, CSV upload, and keeps variables between runs. Most entries also have a **Run in browser** button that turns the example into an editor you can change and run.
 
@@ -46,7 +48,14 @@ Content lives in `content/`, one file per area. `content/sections.js` defines th
 | `code`     | Python inside a JS template literal (backticks). Inside Python strings, write `\\n` to get `\n`. |
 | `docs`     | list of `[label, url]` pairs |
 | `images`   | optional: `[[path, alt text], ...]`. Rendered from the entry's own code by `tools/run_examples.py`, one image per `plt.show()` (or per HTML table the code writes). |
+| `basics`   | optional: "How it works" paragraphs, in plain language |
+| `flows`, `tables`, `concept` | optional: flow diagrams, tables, and the caption of a plot in `assets/concepts/`. Format described at the top of `content/visuals.js`. |
+| `math`     | optional: the collapsed "Show the math" section. LaTeX between `$` signs; format at the top of `content/depth.js`. |
+| `alt`      | optional: `[[library, code], ...]`, the same example in another library |
+| `run`      | optional: `[label, url]` pairs that run code for this method. The page works out "opens in Colab" and so on from the address. |
 | `runNote`  | optional: set it when the example needs a download or an API key. The page then shows it wasn't run end to end. |
+
+Entries can hold these optional fields themselves. For the older ones, `basics`, `math`, `alt` and `run` are in `content/depth.js`, and all diagrams, tables and captions are in `content/visuals.js`, added to each entry by id.
 
 A new file in `content/` also needs a `<script>` line in `index.html`, before `chooser.js`.
 
@@ -73,14 +82,16 @@ Every example's page shows the versions it was tested with, a matching `pip inst
 - `requirements.txt` (+ `requirements-nodeps.txt`): every library the examples import, at the tested versions. For a local environment: `python3 -m venv .venv && source .venv/bin/activate`, then `pip install -r requirements.txt && pip install --no-deps -r requirements-nodeps.txt`. The second file holds lifelines, whose metadata asks for pandas < 3 although it runs on pandas 3; without `--no-deps` pip refuses the whole set.
 - `requirements-browser.txt` (+ `-nodeps`): the same libraries at Pyodide's versions, for testing browser compatibility on desktop.
 
-**In the browser.** Pyodide (`assets/py/worker.js`, `runner.js`) loads Python from cdn.jsdelivr.net and downloads only the packages each example imports; the browser caches them. Compiled libraries come at the versions Pyodide builds (Pyodide 314.0.8 has scikit-learn 1.8.0, pandas 3.0.2, statsmodels 0.14.6), which can be older than the desktop ones. `assets/py/compat.py` translates the few newer arguments the examples use (for example `LogisticRegression(alpha=...)`) and prints a note when it does. Pure-Python packages missing from Pyodide (seaborn, DiCE, lifelines) are installed from PyPI with micropip. Examples that need PyTorch, Transformers, SHAP, lime, great_tables, MLflow, an API key or a dataset download are marked desktop only (14 of 93).
+**In the browser.** Pyodide (`assets/py/worker.js`, `runner.js`) loads Python from cdn.jsdelivr.net and downloads only the packages each example imports; the browser caches them. Compiled libraries come at the versions Pyodide builds (Pyodide 314.0.8 has scikit-learn 1.8.0, pandas 3.0.2, statsmodels 0.14.6), which can be older than the desktop ones. `assets/py/compat.py` translates the few newer arguments the examples use (for example `LogisticRegression(alpha=...)`) and prints a note when it does. Pure-Python packages missing from Pyodide (seaborn, DiCE, lifelines) are installed from PyPI with micropip. Examples that need PyTorch, Transformers, SHAP, lime, great_tables, MLflow, an API key or a dataset download are marked desktop only (28 of 147).
 
 **Checks.** A GitHub workflow runs these on the 1st of each month; run it by hand any time from the Actions tab ("Run workflow"). It's at `.github/workflows/check.yml`:
 
 ```bash
-python3 tools/run_examples.py                 # every example on requirements.txt; rebuilds gallery figures
+python3 tools/run_examples.py                 # every example on requirements.txt; rebuilds gallery figures and saved output
 python3 tools/run_examples.py viz-bar shap    # just these entries
 python3 tools/run_examples.py --all           # include download/API-key examples
+python3 tools/check_math.py                   # recompute the worked examples and parse every formula
+python3 tools/concept_figures.py              # redraw the plots in assets/concepts/ (or just the ids you name)
 python3 tools/check_browser.py                # browser-runnable examples on requirements-browser.txt
 python3 tools/check_links.py                  # every docs and source link
 python3 tools/build_env.py                    # regenerate content/env.js and the requirements files
@@ -98,8 +109,10 @@ Gallery figures follow a few rules (see the "A Clean Plotting Style" entry): a c
 - `assets/py/`: in-browser Python (`worker.js` runs Pyodide, `runner.js` is the editor and output panel, `compat.py` bridges library versions)
 - `assets/appearance-head.js`, `assets/site-config.js`: apply the saved appearance before first paint; site defaults
 - `chooser.js`: the method chooser's decision tree
-- `content/`: all method entries (`viz.js` = figure gallery, `color.js` = color and accessibility, `xai.js` = explainable AI, `practice.js` = fairness, uncertainty, forecasting baselines, data validation, MLflow), `sources.js` (per-claim sources), `env.js` (generated library versions)
+- `content/`: all method entries (`viz.js` = figure gallery, `color.js` = color and accessibility, `xai.js` = explainable AI, `practice.js` = fairness, uncertainty, forecasting baselines, data validation, MLflow, `methods.js` = added statistics, experiments and classic methods, `deep.js` = neural networks, frameworks, transformers, `simulation.js` = simulation, Markov models and optimization, `llm.js` = LLMs and projects), `depth.js` and `visuals.js` (explanations, math, diagrams), `outputs.js` (generated: what each example prints), `sources.js` (per-claim sources), `env.js` (generated library versions)
 - `assets/figures/`: gallery images, rendered from the examples
+- `assets/concepts/`: plots that explain a method, drawn by `tools/concept_figures.py`
+- `assets/temml/`: Temml (MIT license), which draws the formulas; works offline
 - `tools/run_examples.py`: runs the examples and rebuilds the figures
 - `tools/build_env.py`, `check_browser.py`, `check_links.py`, `pyodide-packages.json`: version notes, requirements files and checks
 - `.github/workflows/check.yml`: monthly checks on GitHub
@@ -108,4 +121,4 @@ Gallery figures follow a few rules (see the "A Clean Plotting Style" entry): a c
 
 ## Sources and versions
 
-Each entry has a "Docs & further reading" list and a "Sources" list (`content/sources.js`, 144 claims across all 93 entries) that ties specific claims (defaults, thresholds, version changes, benchmark results) to the page that backs them. Links were checked in December 2026, and `tools/check_links.py` rechecks them weekly. Parameter starting values without a source are rules of thumb.
+Each entry has a "Docs & further reading" list. The original 93 entries, and some of the 54 added later, also have a "Sources" list (`content/sources.js`) that ties specific claims (defaults, thresholds, version changes, benchmark results) to the page that backs them. Links were checked in December 2026, and `tools/check_links.py` rechecks them weekly. Parameter starting values without a source are rules of thumb.

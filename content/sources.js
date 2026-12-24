@@ -232,4 +232,26 @@ const SOURCES = {
     ["The filesystem backend is in maintenance mode; migrate to a database backend (the migration tool targets SQLite)", "MLflow: migrating from the file store", "https://mlflow.org/docs/latest/self-hosting/migrate-from-file-store"],
     ["Outside Databricks, scikit-learn models are saved with skops by default; skops_trusted_types lists types to trust", "MLflow: mlflow.sklearn API", "https://mlflow.org/docs/latest/api_reference/python_api/mlflow.sklearn.html"],
   ],
+
+  // ---------- Added with the fundamentals and deep-learning pages ----------
+  "optimizers": [["L2 regularization and weight decay are equivalent for plain SGD (after rescaling by the learning rate) but not for Adam", "Loshchilov & Hutter: Decoupled Weight Decay Regularization", "https://arxiv.org/abs/1711.05101"]],
+  "lora": [["LoRA freezes the pretrained weights and trains low-rank matrices added to each transformer layer", "Hu et al.: LoRA", "https://arxiv.org/abs/2106.09685"]],
+  "tokenization": [["Byte pair encoding handles rare and unknown words by splitting them into subword units", "Sennrich et al.: Neural Machine Translation of Rare Words with Subword Units", "https://arxiv.org/abs/1508.07909"]],
+  "training-debugging": [
+    ["A softmax classifier should start at a loss of −log(1/number of classes)", "Karpathy: A Recipe for Training Neural Networks", "https://karpathy.github.io/2019/04/25/recipe/"],
+    ["If a model can't drive the loss on a tiny batch to its minimum, there's a bug", "Karpathy: A Recipe for Training Neural Networks", "https://karpathy.github.io/2019/04/25/recipe/"],
+  ],
+  "activations-losses": [["PyTorch's CrossEntropyLoss expects unnormalized logits, and class indices as targets in the usual case", "PyTorch: CrossEntropyLoss", "https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html"]],
+  "regularization-dl": [["Dropout scales the surviving outputs by 1/(1 − p) while training", "PyTorch: Dropout", "https://docs.pytorch.org/docs/stable/generated/torch.nn.Dropout.html"]],
+  "keras-workflow": [
+    ["validation_split takes the last samples, before shuffling", "Keras: model training APIs", "https://keras.io/api/models/model_training_apis/"],
+    ["EarlyStopping keeps the last step's weights unless restore_best_weights=True", "Keras: EarlyStopping", "https://keras.io/api/callbacks/early_stopping/"],
+  ],
+  "tensorflow-core": [["Python side effects inside tf.function, such as print, happen only while tracing", "TensorFlow: tf.function", "https://www.tensorflow.org/api_docs/python/tf/function"]],
+  "sklearn-api": [["An estimator's __init__ should only store its arguments as attributes", "scikit-learn: developing estimators", "https://scikit-learn.org/stable/developers/develop.html"]],
+  "model-comparison": [["Scores from cross-validation folds aren't independent; Nadeau and Bengio's corrected t-test adjusts the variance for that", "scikit-learn: statistical comparison of models", "https://scikit-learn.org/stable/auto_examples/model_selection/plot_grid_search_stats.html"]],
+  "gaussian-process": [["Gaussian processes lose efficiency in high-dimensional spaces", "scikit-learn: Gaussian processes", "https://scikit-learn.org/stable/modules/gaussian_process.html"]],
+  "lda-qda": [["LDA gives at most (classes − 1) components", "scikit-learn: LinearDiscriminantAnalysis", "https://scikit-learn.org/stable/modules/generated/sklearn.discriminant_analysis.LinearDiscriminantAnalysis.html"]],
+  "tool-use": [["Workflows follow code paths set in advance; agents direct their own steps. Start with the simplest thing that works", "Anthropic: Building effective agents", "https://www.anthropic.com/engineering/building-effective-agents"]],
+  "llm-security": [["Prompt injection is LLM01, first on the OWASP list for LLM applications", "OWASP Top 10 for LLM Applications", "https://genai.owasp.org/llm-top-10/"]],
 };

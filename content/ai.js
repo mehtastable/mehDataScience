@@ -412,7 +412,7 @@ print(client.post("/predict", json={"sepal_length": -1}).status_code)   # 422: v
 {
   id: "reproducibility",
   title: "Reproducibility: Seeds, Versions & Run Logs",
-  category: "MLOps",
+  category: "Experiments & Reproducibility",
   tags: ["seeds", "random_state", "requirements", "MLflow", "experiment tracking", "versioning"],
   summary: "Make results repeatable: fix seeds, pin package versions, keep data versioned, and log every run's parameters and metrics so you can compare them and go back.",
   when: ["Always, but it becomes critical once results are shared or models go to production."],
