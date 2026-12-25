@@ -1,7 +1,7 @@
 // Generated file. Do not edit by hand.
 window.AETHER_CATALOG = {
-  "kitVersion": "2.5.0",
-  "atmospheresVersion": "0.4.2",
+  "kitVersion": "2.6.1",
+  "atmospheresVersion": "0.5.1",
   "themes": [
     {
       "id": "midnight",
@@ -108,6 +108,39 @@ window.AETHER_CATALOG = {
     {
       "id": "telemetry-grid",
       "label": "Telemetry Grid",
+      "kind": "css"
+    },
+    {
+      "group": "Gradients"
+    },
+    {
+      "id": "gradient-zenith",
+      "label": "Zenith",
+      "kind": "css"
+    },
+    {
+      "id": "gradient-horizon",
+      "label": "Horizon",
+      "kind": "css"
+    },
+    {
+      "id": "gradient-glow",
+      "label": "Corner Glow",
+      "kind": "css"
+    },
+    {
+      "id": "gradient-aurora",
+      "label": "Aurora",
+      "kind": "css"
+    },
+    {
+      "id": "gradient-dusk",
+      "label": "Dusk",
+      "kind": "css"
+    },
+    {
+      "id": "gradient-vignette",
+      "label": "Vignette",
       "kind": "css"
     },
     {
