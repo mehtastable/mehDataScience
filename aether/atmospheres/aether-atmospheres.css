@@ -1,4 +1,4 @@
-/* Aether Atmospheres 0.5.1 — optional theme + background extension.
+/* Aether Atmospheres 0.6.0 — optional theme + background extension.
    Load after Aether's original stylesheet when using it alongside Aether. */
 [data-atmosphere-theme="midnight"] {
   color-scheme: dark;
@@ -31,7 +31,7 @@
   --aether-brand-frame: #A0A0A0;
   --aether-brand-face: #00FFFF;
   --aether-brand-background: #00022E;
-  --aether-ambient-accent: #00FFFF;
+  --aether-ambient-accent: #F0ABFC;
 }
 [data-atmosphere-theme="nebula"] {
   color-scheme: dark;
@@ -196,7 +196,7 @@
   --aether-brand-frame: #00022E;
   --aether-brand-face: #006A75;
   --aether-brand-background: #FFF8E7;
-  --aether-ambient-accent: #006A75;
+  --aether-ambient-accent: #A34B08;
 }
 [data-atmosphere-theme="velocity"] {
   color-scheme: dark;
@@ -262,7 +262,7 @@
   --aether-brand-frame: #00022E;
   --aether-brand-face: #006A75;
   --aether-brand-background: #FFF8E7;
-  --aether-ambient-accent: #006A75;
+  --aether-ambient-accent: #1D4ED8;
 }
 [data-atmosphere-theme="obsidian"] {
   color-scheme: dark;
@@ -295,7 +295,7 @@
   --aether-brand-frame: #A0A0A0;
   --aether-brand-face: #00FFFF;
   --aether-brand-background: #000000;
-  --aether-ambient-accent: #00FFFF;
+  --aether-ambient-accent: #A78BFA;
 }
 
 /* Apply to a page or section. Static decoration sits behind content,
